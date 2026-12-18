@@ -1,0 +1,829 @@
+{
+  "asset": "https://omniverse-content-staging.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Robots/BostonDynamics/spot/spot_with_arm.usd",
+  "names": [
+    "arm0_sh1",
+    "arm0_el0",
+    "arm0_sh0",
+    "arm0_el1",
+    "fl_hx",
+    "fr_hx",
+    "hl_hx",
+    "hr_hx",
+    "arm0_wr0",
+    "fl_hy",
+    "fr_hy",
+    "hl_hy",
+    "hr_hy",
+    "arm0_wr1",
+    "fl_kn",
+    "fr_kn",
+    "hl_kn",
+    "hr_kn",
+    "arm0_f1x"
+  ],
+  "bodies": [
+    "arm0_link_sh1",
+    "arm0_link_sh0",
+    "arm0_link_el0",
+    "base",
+    "arm0_link_el1",
+    "fl_hip",
+    "fr_hip",
+    "hl_hip",
+    "hr_hip",
+    "arm0_link_wr0",
+    "fl_uleg",
+    "fr_uleg",
+    "hl_uleg",
+    "hr_uleg",
+    "arm0_link_wr1",
+    "fl_lleg",
+    "fr_lleg",
+    "hl_lleg",
+    "hr_lleg",
+    "arm0_link_fngr"
+  ],
+  "link_bounds": [
+    {
+      "link": "base",
+      "min": [
+        -0.4269747168702905,
+        -0.1220634637356847,
+        -0.09232207246389001
+      ],
+      "max": [
+        0.44591437526506106,
+        0.12175860752071484,
+        0.10821803520894802
+      ]
+    },
+    {
+      "link": "arm0_link_wr1",
+      "min": [
+        0.455819547182603,
+        -0.042285748315477725,
+        0.3716857674888715
+      ],
+      "max": [
+        0.6451209403729202,
+        0.041774741792216775,
+        0.48857482868564583
+      ]
+    },
+    {
+      "link": "arm0_link_fngr",
+      "min": [
+        0.5017417665988181,
+        -0.0487837979137407,
+        0.39120962462891684
+      ],
+      "max": [
+        0.6503698927609924,
+        0.048277101464794386,
+        0.48233349589120367
+      ]
+    }
+  ],
+  "joint_positions": [
+    -2.608473300933838,
+    2.6320202350616455,
+    1.0488678299225285e-06,
+    6.742087407474173e-06,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.1392630636692047,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -6.883280093461508e-06,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "dof_limits": [
+    [
+      [
+        -3.141589879989624,
+        0.5235990285873413
+      ],
+      [
+        0.0,
+        3.141589879989624
+      ],
+      [
+        -2.6179897785186768,
+        3.141589879989624
+      ],
+      [
+        -2.792530059814453,
+        2.792530059814453
+      ],
+      [
+        -0.7853979468345642,
+        0.7853979468345642
+      ],
+      [
+        -0.7853979468345642,
+        0.7853979468345642
+      ],
+      [
+        -0.7853979468345642,
+        0.7853979468345642
+      ],
+      [
+        -0.7853979468345642,
+        0.7853979468345642
+      ],
+      [
+        -1.8325998783111572,
+        1.8325998783111572
+      ],
+      [
+        -0.8988449573516846,
+        2.295107841491699
+      ],
+      [
+        -0.8988449573516846,
+        2.295107841491699
+      ],
+      [
+        -0.8988449573516846,
+        2.295107841491699
+      ],
+      [
+        -0.8988449573516846,
+        2.295107841491699
+      ],
+      [
+        -2.879889965057373,
+        2.8797898292541504
+      ],
+      [
+        -2.7928998470306396,
+        -0.24709998071193695
+      ],
+      [
+        -2.7928998470306396,
+        -0.24709998071193695
+      ],
+      [
+        -2.7928998470306396,
+        -0.24709998071193695
+      ],
+      [
+        -2.7928998470306396,
+        -0.24709998071193695
+      ],
+      [
+        -1.5707999467849731,
+        0.0
+      ]
+    ]
+  ],
+  "bare_names": [
+    "fl_hx",
+    "fr_hx",
+    "hl_hx",
+    "hr_hx",
+    "fl_hy",
+    "fr_hy",
+    "hl_hy",
+    "hr_hy",
+    "fl_kn",
+    "fr_kn",
+    "hl_kn",
+    "hr_kn"
+  ],
+  "defaults": [
+    0.10000000149011612,
+    -0.10000000149011612,
+    0.10000000149011612,
+    -0.10000000149011612,
+    0.8999999761581421,
+    0.8999999761581421,
+    1.100000023841858,
+    1.100000023841858,
+    -1.5,
+    -1.5,
+    -1.5,
+    -1.5
+  ],
+  "decimation": 10,
+  "dt": 0.002,
+  "robot_props": [
+    [
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      45.0,
+      115.0,
+      115.0,
+      115.0,
+      115.0
+    ],
+    [
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ],
+    [
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5
+    ],
+    [
+      0.1,
+      -0.1,
+      0.1,
+      -0.1,
+      0.9,
+      0.9,
+      1.1,
+      1.1,
+      -1.5,
+      -1.5,
+      -1.5,
+      -1.5
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "prims": [
+    {
+      "path": "/World/SpotArm/base",
+      "type": "Xform",
+      "world_position": [
+        0.0018203173531219363,
+        -8.807873382465914e-05,
+        0.663069486618042
+      ],
+      "mass": 16.707651138305664
+    },
+    {
+      "path": "/World/SpotArm/base/arm0_sh0",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/base"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_sh0"
+      ],
+      "pos0": "(0.292, 0, 0.188)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Z",
+      "lower": -149.99977111816406,
+      "upper": 179.99984741210938
+    },
+    {
+      "path": "/World/SpotArm/base/fl_hx",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/base"
+      ],
+      "body1": [
+        "/World/SpotArm/fl_hip"
+      ],
+      "pos0": "(0.29785, 0.055, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -44.9999885559082,
+      "upper": 44.9999885559082
+    },
+    {
+      "path": "/World/SpotArm/base/fr_hx",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/base"
+      ],
+      "body1": [
+        "/World/SpotArm/fr_hip"
+      ],
+      "pos0": "(0.29785, -0.055, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -44.9999885559082,
+      "upper": 44.9999885559082
+    },
+    {
+      "path": "/World/SpotArm/base/hl_hx",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/base"
+      ],
+      "body1": [
+        "/World/SpotArm/hl_hip"
+      ],
+      "pos0": "(-0.29785, 0.055, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -44.9999885559082,
+      "upper": 44.9999885559082
+    },
+    {
+      "path": "/World/SpotArm/base/hr_hx",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/base"
+      ],
+      "body1": [
+        "/World/SpotArm/hr_hip"
+      ],
+      "pos0": "(-0.29785, -0.055, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -44.9999885559082,
+      "upper": 44.9999885559082
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_sh0",
+      "type": "Xform",
+      "world_position": [
+        0.29387950897216797,
+        -0.00015082553727552295,
+        0.8509774208068848
+      ],
+      "mass": 1.9046989679336548
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_sh0/arm0_sh1",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_sh0"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_sh1"
+      ],
+      "pos0": "(0, 0, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -179.99984741210938,
+      "upper": 30.00001335144043
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_sh1",
+      "type": "Xform",
+      "world_position": [
+        0.2938794791698456,
+        -0.00015082582831382751,
+        0.8509774208068848
+      ],
+      "mass": 1.8570194244384766
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_sh1/arm0_el0",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_sh1"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_el0"
+      ],
+      "pos0": "(0.3385, 0, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": 0.0,
+      "upper": 179.99984741210938
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_el0",
+      "type": "Xform",
+      "world_position": [
+        -0.0013177767395973206,
+        -0.00036425236612558365,
+        1.0166301727294922
+      ],
+      "mass": 0.9483195543289185
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_el0/arm0_el1",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_el0"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_el1"
+      ],
+      "pos0": "(0.4033, 0, 0.075)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -160.00018310546875,
+      "upper": 160.00018310546875
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_el1",
+      "type": "Xform",
+      "world_position": [
+        0.40451574325561523,
+        -0.00029440224170684814,
+        1.0764235258102417
+      ],
+      "mass": 1.0175482034683228
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_el1/arm0_wr0",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_el1"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_wr0"
+      ],
+      "pos0": "(0, 0, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -105.00023651123047,
+      "upper": 105.00023651123047
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_wr0",
+      "type": "Xform",
+      "world_position": [
+        0.40451571345329285,
+        -0.00029438547790050507,
+        1.0764235258102417
+      ],
+      "mass": 0.5826374292373657
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_wr0/arm0_wr1",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_wr0"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_wr1"
+      ],
+      "pos0": "(0, 0, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "X",
+      "lower": -165.0055389404297,
+      "upper": 164.9998016357422
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_wr1",
+      "type": "Xform",
+      "world_position": [
+        0.40451571345329285,
+        -0.00029438480851240456,
+        1.0764235258102417
+      ],
+      "mass": 0.9333530068397522
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_wr1/arm0_f1x",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/arm0_link_wr1"
+      ],
+      "body1": [
+        "/World/SpotArm/arm0_link_fngr"
+      ],
+      "pos0": "(0.11745, 0, 0.01482)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -90.00020599365234,
+      "upper": 0.0
+    },
+    {
+      "path": "/World/SpotArm/arm0_link_fngr",
+      "type": "Xform",
+      "world_position": [
+        0.5198547840118408,
+        -0.0002821141970343888,
+        1.103088617324829
+      ],
+      "mass": 0.2238331437110901
+    },
+    {
+      "path": "/World/SpotArm/fl_hip",
+      "type": "Xform",
+      "world_position": [
+        0.29965460300445557,
+        0.054997071623802185,
+        0.6630184650421143
+      ],
+      "mass": 1.1368833780288696
+    },
+    {
+      "path": "/World/SpotArm/fl_hip/fl_hy",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/fl_hip"
+      ],
+      "body1": [
+        "/World/SpotArm/fl_uleg"
+      ],
+      "pos0": "(0, 0.110945, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -51.500022888183594,
+      "upper": 131.5
+    },
+    {
+      "path": "/World/SpotArm/fl_uleg",
+      "type": "Xform",
+      "world_position": [
+        0.29962289333343506,
+        0.16594210267066956,
+        0.6630182862281799
+      ],
+      "mass": 2.2562036514282227
+    },
+    {
+      "path": "/World/SpotArm/fl_uleg/fl_kn",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/fl_uleg"
+      ],
+      "body1": [
+        "/World/SpotArm/fl_lleg"
+      ],
+      "pos0": "(0.025, 0, -0.3205)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -160.02137756347656,
+      "upper": -14.15778636932373
+    },
+    {
+      "path": "/World/SpotArm/fl_lleg",
+      "type": "Xform",
+      "world_position": [
+        0.28189846873283386,
+        0.1659366339445114,
+        0.3420338034629822
+      ],
+      "mass": 0.33000001311302185
+    },
+    {
+      "path": "/World/SpotArm/fr_hip",
+      "type": "Xform",
+      "world_position": [
+        0.299686074256897,
+        -0.055002886801958084,
+        0.6629329323768616
+      ],
+      "mass": 1.1368833780288696
+    },
+    {
+      "path": "/World/SpotArm/fr_hip/fr_hy",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/fr_hip"
+      ],
+      "body1": [
+        "/World/SpotArm/fr_uleg"
+      ],
+      "pos0": "(0, -0.110945, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -51.500022888183594,
+      "upper": 131.5
+    },
+    {
+      "path": "/World/SpotArm/fr_uleg",
+      "type": "Xform",
+      "world_position": [
+        0.29971781373023987,
+        -0.16594792902469635,
+        0.6629329919815063
+      ],
+      "mass": 2.2562036514282227
+    },
+    {
+      "path": "/World/SpotArm/fr_uleg/fr_kn",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/fr_uleg"
+      ],
+      "body1": [
+        "/World/SpotArm/fr_lleg"
+      ],
+      "pos0": "(0.025, 0, -0.3205)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -160.02137756347656,
+      "upper": -14.15778636932373
+    },
+    {
+      "path": "/World/SpotArm/fr_lleg",
+      "type": "Xform",
+      "world_position": [
+        0.281860888004303,
+        -0.16595332324504852,
+        0.34195566177368164
+      ],
+      "mass": 0.33000001311302185
+    },
+    {
+      "path": "/World/SpotArm/hl_hip",
+      "type": "Xform",
+      "world_position": [
+        -0.2960454523563385,
+        0.0548267588019371,
+        0.6632060408592224
+      ],
+      "mass": 1.1368833780288696
+    },
+    {
+      "path": "/World/SpotArm/hl_hip/hl_hy",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/hl_hip"
+      ],
+      "body1": [
+        "/World/SpotArm/hl_uleg"
+      ],
+      "pos0": "(0, 0.110945, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -51.500022888183594,
+      "upper": 131.5
+    },
+    {
+      "path": "/World/SpotArm/hl_uleg",
+      "type": "Xform",
+      "world_position": [
+        -0.296077162027359,
+        0.16577176749706268,
+        0.6632340550422668
+      ],
+      "mass": 2.2562036514282227
+    },
+    {
+      "path": "/World/SpotArm/hl_uleg/hl_kn",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/hl_uleg"
+      ],
+      "body1": [
+        "/World/SpotArm/hl_lleg"
+      ],
+      "pos0": "(0.025, 0, -0.3205)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -160.02137756347656,
+      "upper": -14.15778636932373
+    },
+    {
+      "path": "/World/SpotArm/hl_lleg",
+      "type": "Xform",
+      "world_position": [
+        -0.313664048910141,
+        0.1658478081226349,
+        0.3422417938709259
+      ],
+      "mass": 0.33000001311302185
+    },
+    {
+      "path": "/World/SpotArm/hr_hip",
+      "type": "Xform",
+      "world_position": [
+        -0.2960140109062195,
+        -0.05517321079969406,
+        0.663120448589325
+      ],
+      "mass": 1.1368833780288696
+    },
+    {
+      "path": "/World/SpotArm/hr_hip/hr_hy",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/hr_hip"
+      ],
+      "body1": [
+        "/World/SpotArm/hr_uleg"
+      ],
+      "pos0": "(0, -0.110945, 0)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -51.500022888183594,
+      "upper": 131.5
+    },
+    {
+      "path": "/World/SpotArm/hr_uleg",
+      "type": "Xform",
+      "world_position": [
+        -0.29598233103752136,
+        -0.16611823439598083,
+        0.6630926132202148
+      ],
+      "mass": 2.2562036514282227
+    },
+    {
+      "path": "/World/SpotArm/hr_uleg/hr_kn",
+      "type": "PhysicsRevoluteJoint",
+      "body0": [
+        "/World/SpotArm/hr_uleg"
+      ],
+      "body1": [
+        "/World/SpotArm/hr_lleg"
+      ],
+      "pos0": "(0.025, 0, -0.3205)",
+      "pos1": "(0, 0, 0)",
+      "rot0": "(1, 0, 0, 0)",
+      "rot1": "(1, 0, 0, 0)",
+      "axis": "Y",
+      "lower": -160.02137756347656,
+      "upper": -14.15778636932373
+    },
+    {
+      "path": "/World/SpotArm/hr_lleg",
+      "type": "Xform",
+      "world_position": [
+        -0.3137880563735962,
+        -0.16604264080524445,
+        0.3421124815940857
+      ],
+      "mass": 0.33000001311302185
+    }
+  ]
+}

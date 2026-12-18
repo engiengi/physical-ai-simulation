@@ -1,0 +1,6 @@
+diff --git a/envs/_base_task.py b/envs/_base_task.py
+--- a/envs/_base_task.py
++++ b/envs/_base_task.py
+@@ -215 +215 @@
+-        sapien.render.set_camera_shader_dir("rt")
++        sapien.render.set_camera_shader_dir(os.environ.get("ROBOTWIN_CAMERA_SHADER", "rt"))

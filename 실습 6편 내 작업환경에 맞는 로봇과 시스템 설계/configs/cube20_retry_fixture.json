@@ -1,0 +1,27 @@
+{
+  "purpose": "explicit simulated operator fixture reset between failed learned trials; never task fallback",
+  "carton_size_m": [
+    0.2,
+    0.2,
+    0.2
+  ],
+  "xy_offset_from_nominal_m": [
+    -0.0013866424560546875,
+    0.007628917694091797
+  ],
+  "orientation_wxyz": [
+    1,
+    0,
+    0,
+    0
+  ],
+  "first_retry_seed": 143,
+  "increment_seed_after_first_retry": true,
+  "first_handoff_unchanged": true,
+  "provenance": {
+    "run": "outputs/development/cube_dock_policy_large_tote_02",
+    "successful_episode": 0,
+    "initial_observation_event_sequence": 2,
+    "events_sha256": "0b88a7f41ffbf6f7b5532d45e58786ff60889b8b9bb576d04b78189a5ac545d5"
+  }
+}

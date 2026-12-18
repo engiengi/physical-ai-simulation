@@ -1,0 +1,103 @@
+project:
+  name: lerobot_il_compare
+  output_dir: results
+  seed: 42
+
+environment:
+  env_type: libero
+  task_name: libero_object
+  task_ids: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  control_mode: relative
+  max_parallel_tasks: 1
+  observation_height: 256
+  observation_width: 256
+  visible_render_backend: glfw
+  headless_render_backend: egl
+
+dataset:
+  repo_id: HuggingFaceVLA/libero
+  local_path: results/datasets/libero_object
+  num_episodes: all
+  suite_episodes_file: results/datasets/libero_object/libero_object_task_episodes.json
+
+simulation:
+  output_dir: results/sim_check
+  steps: 120
+  fps: 30
+  action_mode: noop
+  play_after_save: false
+
+training:
+  device: cuda
+  steps: 50000
+  batch_size: 8
+  save_freq: 25000
+  eval_freq: 0
+  eval_episodes: 3
+
+policies:
+  act_50k:
+    policy_type: act
+    repo_id: local/lerobot-libero-act
+    output_dir: results/train_act_50k
+    steps: 50000
+    save_freq: 25000
+    mid_step: 25000
+    final_step: 50000
+  act_100k:
+    policy_type: act
+    repo_id: local/lerobot-libero-act
+    output_dir: results/train_act_100k
+    steps: 100000
+    save_freq: 50000
+    mid_step: 50000
+    final_step: 100000
+  diffusion_50k:
+    policy_type: diffusion
+    repo_id: local/lerobot-libero-diffusion
+    output_dir: results/train_diffusion_50k
+    steps: 50000
+    save_freq: 25000
+    mid_step: 25000
+    final_step: 50000
+  act_object_50k:
+    policy_type: act
+    repo_id: local/lerobot-libero-act-object
+    output_dir: results/train_act_object_50k
+    episodes_file: results/datasets/libero_object/libero_object_task_episodes.json
+    steps: 50000
+    save_freq: 25000
+    mid_step: 25000
+    final_step: 50000
+  diffusion_object_50k:
+    policy_type: diffusion
+    repo_id: local/lerobot-libero-diffusion-object
+    output_dir: results/train_diffusion_object_50k
+    episodes_file: results/datasets/libero_object/libero_object_task_episodes.json
+    steps: 50000
+    save_freq: 25000
+    mid_step: 25000
+    final_step: 50000
+
+rollout:
+  num_trials: 30
+  batch_size: 1
+  save_video: true
+  show_window: true
+  mid_step: 25000
+  final_step: 50000
+  act_50k_final_output_dir: results/rollout_act_50k_libero_object_all
+  act_100k_final_output_dir: results/rollout_act_100k_libero_object_all
+  diffusion_50k_final_output_dir: results/rollout_diffusion_50k_libero_object_all
+  act_object_50k_final_output_dir: results/rollout_act_object_50k_libero_object_all
+  diffusion_object_50k_final_output_dir: results/rollout_diffusion_object_50k_libero_object_all
+  video_player: ffplay
+
+comparison:
+  policies: [act_50k, act_100k, diffusion_50k]
+  stages: [final]
+  output_file: results/comparison_libero_object_all.md
+
+notes:
+  description: LeRobot LIBERO simulation-based ACT vs Diffusion Policy comparison.
+  reproducibility: Experiments A and B use LeRobot 0.4.4 in LeRobot_env.

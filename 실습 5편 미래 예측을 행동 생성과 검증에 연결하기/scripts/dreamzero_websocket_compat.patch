@@ -1,0 +1,39 @@
+--- a/eval_utils/policy_client.py
++++ b/eval_utils/policy_client.py
+@@ -4,6 +4,7 @@
+ 
+ """
+ 
++import inspect
+ import logging
+ import time
+ from typing import Dict, Tuple
+@@ -38,13 +39,16 @@
+ 
+     def _wait_for_server(self) -> Tuple[websockets.sync.client.ClientConnection, Dict]:
+         logging.info(f"Waiting for server at {self._uri}...")
++        # Isaac Sim 5.1 pins websockets 12; sync keepalive options arrived later.
++        keepalive = {}
++        if "ping_interval" in inspect.signature(websockets.sync.client.connect).parameters:
++            keepalive = {"ping_interval": PING_INTERVAL_SECS, "ping_timeout": PING_TIMEOUT_SECS}
+         try:
+             conn = websockets.sync.client.connect(
+                 self._uri, 
+                 compression=None, 
+                 max_size=None,
+-                ping_interval=PING_INTERVAL_SECS,
+-                ping_timeout=PING_TIMEOUT_SECS,
++                **keepalive,
+             )
+             metadata = msgpack_numpy.unpackb(conn.recv())
+             return conn, metadata
+@@ -56,8 +60,7 @@
+             self._uri, 
+             compression=None, 
+             max_size=None,
+-            ping_interval=PING_INTERVAL_SECS,
+-            ping_timeout=PING_TIMEOUT_SECS,
++            **keepalive,
+         )
+         metadata = msgpack_numpy.unpackb(conn.recv())
+         return conn, metadata

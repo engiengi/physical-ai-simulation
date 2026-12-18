@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "world-action-model-lab"
+version = "0.1.0"
+description = "Physical AI lecture 5: official WAM inference and evidence collection"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "Pillow>=10", "opencv-python-headless>=4.8", "matplotlib>=3.7", "scipy>=1.10", "PyYAML>=6", "msgpack>=1", "websockets>=15,<17", "huggingface-hub>=0.35", "pyarrow>=14"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[project.scripts]
+wam = "wam.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["wam*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

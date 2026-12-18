@@ -1,0 +1,86 @@
+{
+  "selected": {
+    "object": "butter",
+    "variants": [
+      {
+        "case": {
+          "case_id": "object02_original_0",
+          "base_task": "pick_up_the_butter_and_place_it_in_the_basket",
+          "object": "butter",
+          "category": "Camera Viewpoints",
+          "task_name": "pick_up_the_butter_and_place_it_in_the_basket_view_301_15_100_0_0_initstate_0",
+          "init_state_index": 0,
+          "seed": 20261215,
+          "instruction": "Pick the butter and place it in the basket",
+          "bddl_sha256": "5d8053b40ff33246fdbcc38548db84032c6bb647b4b88b6646d9cf6b73a5006c",
+          "difficulty_level": 5,
+          "classification_id": 901,
+          "view_family": "external_angle"
+        },
+        "successes": 3,
+        "total": 10
+      }
+    ]
+  },
+  "original": {
+    "case_id": "object02_original_0",
+    "base_task": "pick_up_the_butter_and_place_it_in_the_basket",
+    "object": "butter",
+    "category": "Original",
+    "task_name": "pick_up_the_butter_and_place_it_in_the_basket",
+    "init_state_index": 0,
+    "seed": 20261215,
+    "instruction": "Pick the butter and place it in the basket",
+    "bddl_sha256": "5d8053b40ff33246fdbcc38548db84032c6bb647b4b88b6646d9cf6b73a5006c",
+    "difficulty_level": null
+  },
+  "config": {
+    "run_id": "libero_plus_object_20261015",
+    "suite": "libero_object",
+    "selection_seed": 20261015,
+    "variants_per_task_category": 2,
+    "baseline_initial_states": [
+      0,
+      1
+    ],
+    "n_action_steps": [
+      50,
+      20,
+      10,
+      5
+    ],
+    "episode_length": 280,
+    "image_size": 256,
+    "video_fps": 20,
+    "num_steps_wait": 10,
+    "checkpoint": "lerobot/pi05_libero_finetuned_v044",
+    "checkpoint_revision": "7152f13e34c6c115d808aea0e5d08aca74eac14b",
+    "weight_sha256": "877b3ec1130548b69af7f8aeef3ec9d3fc7738040f0b9beb490857ec970997ae",
+    "libero_plus_commit": "4976dc30028e805ff8094b55501d532c48fec182",
+    "compile_model": false,
+    "prompt_source": "bddl_language_instruction",
+    "categories": [
+      "Background Textures",
+      "Camera Viewpoints",
+      "Language Instructions",
+      "Light Conditions",
+      "Objects Layout",
+      "Robot Initial States",
+      "Sensor Noise"
+    ],
+    "objects": [
+      "alphabet_soup",
+      "bbq_sauce",
+      "butter",
+      "chocolate_pudding",
+      "cream_cheese",
+      "ketchup",
+      "milk",
+      "orange_juice",
+      "salad_dressing",
+      "tomato_sauce"
+    ]
+  },
+  "source_evidence": "outputs/plus_view_adaptation_20261020/single_candidate_confirmation/candidate00/confirmation.json",
+  "selection_note": "Candidate-discovery result (3/10), not the held-out before/after evaluation."
+}

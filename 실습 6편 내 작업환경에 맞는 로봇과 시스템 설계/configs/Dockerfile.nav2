@@ -1,0 +1,8 @@
+FROM ros:jazzy-ros-base
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+    ros-jazzy-navigation2 ros-jazzy-nav2-bringup ros-jazzy-slam-toolbox \
+    ros-jazzy-tf-transformations ros-jazzy-pointcloud-to-laserscan python3-colcon-common-extensions \
+    && rm -rf /var/lib/apt/lists/*
+ENV ROS_DOMAIN_ID=87
+ENV FASTDDS_BUILTIN_TRANSPORTS=UDPv4
+CMD ["bash"]

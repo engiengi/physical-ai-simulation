@@ -1,0 +1,7 @@
+{
+  "nav_speed_m_s": 0.55,
+  "dock_speed_scale": 1.0,
+  "lidar_height_m": 0.48,
+  "amcl_min_particles": 500,
+  "amcl_max_particles": 2000
+}

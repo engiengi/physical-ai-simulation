@@ -1,0 +1,6 @@
+server_url: ws://127.0.0.1:8848
+camera_order: [head, left_wrist, right_wrist]
+state_layout: robotwin_dual_eef_xyz_rot6d_gripper20
+state_dim: 20
+action_dim: 20
+action_layout: robotwin_dual_eef_xyz_rot6d_gripper20

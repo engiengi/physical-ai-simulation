@@ -1,0 +1,84 @@
+{
+  "run_id": "horizon_student_01",
+  "seed": 42,
+  "batch_size": 8,
+  "train_steps": 100000,
+  "checkpoint_steps": [
+    50000,
+    100000
+  ],
+  "dataset_repo": "HuggingFaceVLA/libero",
+  "dataset_episodes": 1693,
+  "dataset_frames": 273465,
+  "suite": "libero_object",
+  "task_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "trials_per_task": 30,
+  "max_episode_steps": 280,
+  "allow_validation_patch": false,
+  "comparison_scope": "ACT uses one observation, Diffusion uses two. Match executed action counts and evaluation initial states; prediction windows and observation histories remain explicitly different.",
+  "queue_order": [
+    "act_h64_a32_o1",
+    "act_h100_a100_o1_reference",
+    "diffusion_h64_a32_o2",
+    "diffusion_h104_a100_o2"
+  ],
+  "comparison_pairs": [
+    [
+      "act_h64_a32_o1",
+      "diffusion_h64_a32_o2"
+    ],
+    [
+      "act_h100_a100_o1_reference",
+      "diffusion_h104_a100_o2"
+    ],
+    [
+      "act_h64_a32_o1",
+      "act_h100_a100_o1_reference"
+    ],
+    [
+      "diffusion_h64_a32_o2",
+      "diffusion_h104_a100_o2"
+    ]
+  ],
+  "profiles": {
+    "act_h64_a32_o1": {
+      "type": "act",
+      "horizon": 64,
+      "n_action_steps": 32,
+      "n_obs_steps": 1,
+      "template": "configs/horizon_act_template.json"
+    },
+    "act_h100_a100_o1_reference": {
+      "type": "act",
+      "horizon": 100,
+      "n_action_steps": 100,
+      "n_obs_steps": 1,
+      "template": "configs/horizon_act_template.json"
+    },
+    "diffusion_h64_a32_o2": {
+      "type": "diffusion",
+      "horizon": 64,
+      "n_action_steps": 32,
+      "n_obs_steps": 2,
+      "template": "configs/horizon_diffusion_template.json"
+    },
+    "diffusion_h104_a100_o2": {
+      "type": "diffusion",
+      "horizon": 104,
+      "n_action_steps": 100,
+      "n_obs_steps": 2,
+      "template": "configs/horizon_diffusion_template.json"
+    }
+  }
+}

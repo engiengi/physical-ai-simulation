@@ -1,0 +1,53 @@
+{
+  "purpose": "Prospective V4 final paired test; not used for candidate selection or collection.",
+  "trials": [
+    {
+      "seed": 10100,
+      "robot_xy_offset_m": [
+        -0.007,
+        -0.008
+      ],
+      "robot_yaw_offset_rad": 0.009
+    },
+    {
+      "seed": 10101,
+      "robot_xy_offset_m": [
+        0.006,
+        -0.009
+      ],
+      "robot_yaw_offset_rad": -0.009
+    },
+    {
+      "seed": 10102,
+      "robot_xy_offset_m": [
+        -0.003,
+        0.008
+      ],
+      "robot_yaw_offset_rad": 0.004
+    },
+    {
+      "seed": 10103,
+      "robot_xy_offset_m": [
+        0.008,
+        0.003
+      ],
+      "robot_yaw_offset_rad": -0.004
+    },
+    {
+      "seed": 10104,
+      "robot_xy_offset_m": [
+        0.003,
+        -0.002
+      ],
+      "robot_yaw_offset_rad": 0.002
+    },
+    {
+      "seed": 10105,
+      "robot_xy_offset_m": [
+        -0.008,
+        0.006
+      ],
+      "robot_yaw_offset_rad": -0.003
+    }
+  ]
+}

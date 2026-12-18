@@ -1,0 +1,329 @@
+{
+  "purpose": "Actual previous-v2 GR00T attempts; hand over to offline teacher only after 2500 unsuccessful actions; new evaluation seeds 9700+ excluded",
+  "trials": [
+    {
+      "seed": 9400,
+      "robot_xy_offset_m": [
+        0,
+        0
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9402,
+      "robot_xy_offset_m": [
+        0.006,
+        -0.008
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9405,
+      "robot_xy_offset_m": [
+        0.004,
+        0.004
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9610,
+      "robot_xy_offset_m": [
+        0.001,
+        0.0015
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9612,
+      "robot_xy_offset_m": [
+        0.007,
+        -0.006500000000000001
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9615,
+      "robot_xy_offset_m": [
+        0.005,
+        0.0055
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9620,
+      "robot_xy_offset_m": [
+        -0.001,
+        0.0015
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9622,
+      "robot_xy_offset_m": [
+        0.005,
+        -0.006500000000000001
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9625,
+      "robot_xy_offset_m": [
+        0.003,
+        0.0055
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9630,
+      "robot_xy_offset_m": [
+        0.001,
+        -0.0015
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9632,
+      "robot_xy_offset_m": [
+        0.007,
+        -0.0095
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9635,
+      "robot_xy_offset_m": [
+        0.005,
+        0.0025
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9640,
+      "robot_xy_offset_m": [
+        -0.001,
+        0.0015
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9642,
+      "robot_xy_offset_m": [
+        0.005,
+        -0.006500000000000001
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9645,
+      "robot_xy_offset_m": [
+        0.003,
+        0.0055
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.64
+    },
+    {
+      "seed": 9650,
+      "robot_xy_offset_m": [
+        0.001,
+        0.0015
+      ],
+      "robot_yaw_offset_rad": 0,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9400",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 0,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9652,
+      "robot_xy_offset_m": [
+        0.007,
+        -0.006500000000000001
+      ],
+      "robot_yaw_offset_rad": -0.008,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9402",
+      "split": "validation",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 2,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    },
+    {
+      "seed": 9655,
+      "robot_xy_offset_m": [
+        0.005,
+        0.0055
+      ],
+      "robot_yaw_offset_rad": 0.005,
+      "source_run": "outputs/development/g1_adaptation_v2_new_open",
+      "source_group": "v2_condition_9405",
+      "split": "train",
+      "parent_failure": {
+        "run": "outputs/development/g1_adaptation_v2_new_open",
+        "trial": 5,
+        "reason": "action budget exhausted"
+      },
+      "lower_seconds": 5.0,
+      "crouch_height_m": 0.68
+    }
+  ]
+}

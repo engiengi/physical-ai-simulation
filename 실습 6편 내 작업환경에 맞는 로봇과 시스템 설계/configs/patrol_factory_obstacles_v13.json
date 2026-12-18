@@ -1,0 +1,151 @@
+{
+  "description": "Experimental sensor-localized outer patrol with live LiDAR A* detours and 6 cm cable covers; not yet validated",
+  "cruise_speed_m_s": 0.65,
+  "acceleration_m_s2": 0.3,
+  "yaw_rate_rad_s": 0.8,
+  "yaw_acceleration_rad_s2": 0.8,
+  "initial_position": [
+    7.95,
+    5.0,
+    0.4
+  ],
+  "initial_quaternion_wxyz": [
+    0.7071067811865476,
+    0,
+    0,
+    0.7071067811865476
+  ],
+  "waypoints": [
+    [
+      7.95,
+      14
+    ],
+    [
+      7.5,
+      15.5
+    ],
+    [
+      6,
+      16
+    ],
+    [
+      -6,
+      16
+    ],
+    [
+      -7.5,
+      15.5
+    ],
+    [
+      -8.15,
+      14
+    ],
+    [
+      -8.15,
+      -7
+    ],
+    [
+      -7.5,
+      -8.5
+    ],
+    [
+      -6,
+      -9
+    ],
+    [
+      6,
+      -9
+    ],
+    [
+      7.5,
+      -8.5
+    ],
+    [
+      7.95,
+      -7
+    ],
+    [
+      7.95,
+      5
+    ]
+  ],
+  "zone_min_xy": [
+    3.8,
+    8.8
+  ],
+  "zone_max_xy": [
+    7.2,
+    12.8
+  ],
+  "actor_start": [
+    6.0,
+    14.0,
+    0.0
+  ],
+  "actor_end": [
+    6.0,
+    12.0,
+    0.0
+  ],
+  "actor_entry_start_s": 2,
+  "actor_entry_duration_s": 4,
+  "zone_confirmation_frames": 3,
+  "zone_inset_m": 0.15,
+  "localization": "actual RTX LiDAR / RF2O / AMCL; no simulator-pose navigation",
+  "lookahead_m": 0.8,
+  "actor_pose": "standing",
+  "actor_placement_note": "Moved within the marked zone for sustained forward-camera visibility; actual image and clearance verified per run.",
+  "cable_protectors": [
+    {
+      "center_xy": [
+        7.95,
+        -5.0
+      ],
+      "width_m": 1.25,
+      "length_m": 0.6,
+      "flat_top_length_m": 0.18,
+      "height_m": 0.06,
+      "travel_direction_y": 1
+    },
+    {
+      "center_xy": [
+        -8.15,
+        5
+      ],
+      "width_m": 1.25,
+      "length_m": 0.6,
+      "flat_top_length_m": 0.18,
+      "height_m": 0.06,
+      "travel_direction_y": -1
+    }
+  ],
+  "route_revision_reason": "AMR has a wide physical cargo platform, so the east cable protector is moved south of its shipping route (y=-5m versus AMR approach y=-3.4m). Go2 still crosses east and west protectors during its assigned circuit. Trial02 passed the second crate but entered the low supply-platform edge that the horizontal scan did not observe. Move this crate 0.40m toward the rack to leave a clear industrial aisle; this is an environment change, not a claim of terrain-policy improvement.",
+  "heading_brake": true,
+  "stop_after_loop": true,
+  "mission": "One outer patrol circuit, then monitored standby at the return point. A later circuit requires a new task; repeated patrol reliability remains a separate experiment.",
+  "obstacle_avoidance": true,
+  "route_obstacles": [
+    {
+      "center_xy": [
+        7.95,
+        9.5
+      ],
+      "size_m": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    },
+    {
+      "center_xy": [
+        -8.55,
+        2.5
+      ],
+      "size_m": [
+        0.7,
+        0.7,
+        0.7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,874 @@
+{
+  "assets": {
+    "Conveyors/Section_0": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Props/Conveyors/ConveyorBelt_A05.usd",
+      "prim_path": "/World/Conveyors/Section_0/Model",
+      "position_m": [
+        -3.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        1.0
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -3.000083160400391,
+        -2.4028443327099143,
+        0.0
+      ],
+      "bounds_max": [
+        -0.9999993896484378,
+        -1.597177842524083,
+        1.1663307189941405
+      ]
+    },
+    "Conveyors/Section_1": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Props/Conveyors/ConveyorBelt_A05.usd",
+      "prim_path": "/World/Conveyors/Section_1/Model",
+      "position_m": [
+        -1.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        1.0
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -1.0000831604003908,
+        -2.4028443327099143,
+        0.0
+      ],
+      "bounds_max": [
+        1.0000006103515626,
+        -1.597177842524083,
+        1.1663307189941405
+      ]
+    },
+    "Conveyors/Section_2": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Props/Conveyors/ConveyorBelt_A05.usd",
+      "prim_path": "/World/Conveyors/Section_2/Model",
+      "position_m": [
+        1.0,
+        -2.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        1.0
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        0.9999168395996093,
+        -2.4028443327099143,
+        0.0
+      ],
+      "bounds_max": [
+        3.0000006103515626,
+        -1.597177842524083,
+        1.1663307189941405
+      ]
+    },
+    "SupplyRack/Frame_0": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Environments/Simple_Warehouse/Props/SM_RackFrame_03.usd",
+      "prim_path": "/World/SupplyRack/Frame_0/Model",
+      "position_m": [
+        -4.8,
+        0.65,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        0.6
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -4.863447621834704,
+        0.30000385899826637,
+        -1.8369489497003955e-17
+      ],
+      "bounds_max": [
+        -4.736559406744851,
+        0.9999995589703492,
+        1.8000013130307404
+      ]
+    },
+    "SupplyRack/Frame_1": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Environments/Simple_Warehouse/Props/SM_RackFrame_03.usd",
+      "prim_path": "/World/SupplyRack/Frame_1/Model",
+      "position_m": [
+        -2.6,
+        0.65,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        0.7,
+        0.6
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -2.663447621834704,
+        0.30000385899826637,
+        -1.8369489497003955e-17
+      ],
+      "bounds_max": [
+        -2.536559406744851,
+        0.9999995589703492,
+        1.8000013130307404
+      ]
+    },
+    "SupplyRack/Shelf_0": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Environments/Simple_Warehouse/Props/SM_RackShelf_01.usd",
+      "prim_path": "/World/SupplyRack/Shelf_0/Model",
+      "position_m": [
+        -3.7,
+        0.65,
+        0.55
+      ],
+      "scale": [
+        0.55,
+        0.65,
+        0.4
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -4.800000167101621,
+        0.30004768148585603,
+        0.41204306133059376
+      ],
+      "bounds_max": [
+        -2.599999832898379,
+        0.9999516490348133,
+        0.560162681503872
+      ]
+    },
+    "SupplyRack/Shelf_1": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Environments/Simple_Warehouse/Props/SM_RackShelf_01.usd",
+      "prim_path": "/World/SupplyRack/Shelf_1/Model",
+      "position_m": [
+        -3.7,
+        0.65,
+        1.1
+      ],
+      "scale": [
+        0.55,
+        0.65,
+        0.4
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -4.800000167101621,
+        0.30004768148585603,
+        0.9620430613305938
+      ],
+      "bounds_max": [
+        -2.599999832898379,
+        0.9999516490348133,
+        1.110162681503872
+      ]
+    },
+    "SupplyRack/Shelf_2": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Environments/Simple_Warehouse/Props/SM_RackShelf_01.usd",
+      "prim_path": "/World/SupplyRack/Shelf_2/Model",
+      "position_m": [
+        -3.7,
+        0.65,
+        1.65
+      ],
+      "scale": [
+        0.55,
+        0.65,
+        0.4
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        -4.800000167101621,
+        0.30004768148585603,
+        1.5120430613305937
+      ],
+      "bounds_max": [
+        -2.599999832898379,
+        0.9999516490348133,
+        1.660162681503872
+      ]
+    },
+    "Robots/G1": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Robots/Unitree/G1/g1.usd",
+      "prim_path": "/World/Robots/G1/Model",
+      "position_m": [
+        -3.85,
+        -0.22,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "yaw_degrees": 90.0,
+      "bounds_min": [
+        -4.035855927204246,
+        -0.2950685043032451,
+        0.0005544977785584578
+      ],
+      "bounds_max": [
+        -3.664390245857028,
+        0.2029473092932322,
+        1.324062197718738
+      ]
+    },
+    "Robots/Go2": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/IsaacLab/Robots/Unitree/Go2/go2.usd",
+      "prim_path": "/World/Robots/Go2/Model",
+      "position_m": [
+        5.0,
+        0.6,
+        0.4
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "yaw_degrees": 180.0,
+      "bounds_min": [
+        4.657348736427064,
+        0.3676693166761964,
+        -0.014674990765992262
+      ],
+      "bounds_max": [
+        5.429317907792084,
+        0.7744377480809423,
+        0.37541648596374944
+      ]
+    },
+    "Robots/ShippingAMR": {
+      "url": "https://omniverse-content-production.s3-us-west-2.amazonaws.com/Assets/Isaac/6.0/Isaac/Robots/Idealworks/iwhub/iw_hub.usd",
+      "prim_path": "/World/Robots/ShippingAMR/Model",
+      "position_m": [
+        3.05,
+        -3.4,
+        0.082
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "yaw_degrees": 0.0,
+      "bounds_min": [
+        2.016724085061458,
+        -3.729037948256807,
+        -0.0011220609412154702
+      ],
+      "bounds_max": [
+        3.4475762564485595,
+        -3.06990586535269,
+        0.3229997293837369
+      ]
+    }
+  },
+  "products": [
+    {
+      "object_id": "rack_00_00",
+      "prim_path": "/World/Products/rack_00_00",
+      "ground_truth": "normal",
+      "position": [
+        -4.55,
+        0.46,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_00_01",
+      "prim_path": "/World/Products/rack_00_01",
+      "ground_truth": "normal",
+      "position": [
+        -4.21,
+        0.73,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_00_02",
+      "prim_path": "/World/Products/rack_00_02",
+      "ground_truth": "worn",
+      "position": [
+        -3.8699999999999997,
+        0.46,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_00_03",
+      "prim_path": "/World/Products/rack_00_03",
+      "ground_truth": "normal",
+      "position": [
+        -3.53,
+        0.73,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_00_04",
+      "prim_path": "/World/Products/rack_00_04",
+      "ground_truth": "open",
+      "position": [
+        -3.1899999999999995,
+        0.46,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_00_05",
+      "prim_path": "/World/Products/rack_00_05",
+      "ground_truth": "normal",
+      "position": [
+        -2.8499999999999996,
+        0.73,
+        0.563162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_00",
+      "prim_path": "/World/Products/rack_01_00",
+      "ground_truth": "normal",
+      "position": [
+        -4.55,
+        0.46,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_01",
+      "prim_path": "/World/Products/rack_01_01",
+      "ground_truth": "normal",
+      "position": [
+        -4.21,
+        0.73,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_02",
+      "prim_path": "/World/Products/rack_01_02",
+      "ground_truth": "worn",
+      "position": [
+        -3.8699999999999997,
+        0.46,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_03",
+      "prim_path": "/World/Products/rack_01_03",
+      "ground_truth": "normal",
+      "position": [
+        -3.53,
+        0.73,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_04",
+      "prim_path": "/World/Products/rack_01_04",
+      "ground_truth": "open",
+      "position": [
+        -3.1899999999999995,
+        0.46,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_01_05",
+      "prim_path": "/World/Products/rack_01_05",
+      "ground_truth": "normal",
+      "position": [
+        -2.8499999999999996,
+        0.73,
+        1.113162681503872
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_00",
+      "prim_path": "/World/Products/rack_02_00",
+      "ground_truth": "normal",
+      "position": [
+        -4.55,
+        0.46,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_01",
+      "prim_path": "/World/Products/rack_02_01",
+      "ground_truth": "normal",
+      "position": [
+        -4.21,
+        0.73,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_02",
+      "prim_path": "/World/Products/rack_02_02",
+      "ground_truth": "worn",
+      "position": [
+        -3.8699999999999997,
+        0.46,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_03",
+      "prim_path": "/World/Products/rack_02_03",
+      "ground_truth": "normal",
+      "position": [
+        -3.53,
+        0.73,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_04",
+      "prim_path": "/World/Products/rack_02_04",
+      "ground_truth": "open",
+      "position": [
+        -3.1899999999999995,
+        0.46,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "rack_02_05",
+      "prim_path": "/World/Products/rack_02_05",
+      "ground_truth": "normal",
+      "position": [
+        -2.8499999999999996,
+        0.73,
+        1.6631626815038718
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "line_000",
+      "prim_path": "/World/Products/line_000",
+      "ground_truth": "normal",
+      "position": [
+        -2.5,
+        -2.0,
+        0.7753070983886721
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "line_001",
+      "prim_path": "/World/Products/line_001",
+      "ground_truth": "worn",
+      "position": [
+        -1.5,
+        -2.0,
+        0.7753070983886721
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "line_002",
+      "prim_path": "/World/Products/line_002",
+      "ground_truth": "open",
+      "position": [
+        -0.5,
+        -2.0,
+        0.7753070983886721
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "line_003",
+      "prim_path": "/World/Products/line_003",
+      "ground_truth": "normal",
+      "position": [
+        0.6,
+        -2.0,
+        0.7753070983886721
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "line_004",
+      "prim_path": "/World/Products/line_004",
+      "ground_truth": "normal",
+      "position": [
+        1.65,
+        -2.0,
+        0.7753070983886721
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "cargo_000",
+      "prim_path": "/World/Products/cargo_000",
+      "ground_truth": "normal",
+      "position": [
+        2.98,
+        -3.48,
+        0.275
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    },
+    {
+      "object_id": "cargo_001",
+      "prim_path": "/World/Products/cargo_001",
+      "ground_truth": "normal",
+      "position": [
+        2.75,
+        -3.48,
+        0.275
+      ],
+      "size_m": [
+        0.16,
+        0.07,
+        0.11
+      ],
+      "mass_kg": 0.12,
+      "rigid_body": true
+    }
+  ],
+  "robot_dofs": {
+    "InspectionFranka": [
+      "panda_joint1",
+      "panda_joint2",
+      "panda_joint3",
+      "panda_joint4",
+      "panda_joint5",
+      "panda_joint6",
+      "panda_joint7",
+      "panda_finger_joint1",
+      "panda_finger_joint2"
+    ],
+    "LoadingFranka": [
+      "panda_joint1",
+      "panda_joint2",
+      "panda_joint3",
+      "panda_joint4",
+      "panda_joint5",
+      "panda_joint6",
+      "panda_joint7",
+      "panda_finger_joint1",
+      "panda_finger_joint2"
+    ],
+    "G1": [
+      "left_hip_pitch_joint",
+      "right_hip_pitch_joint",
+      "waist_yaw_joint",
+      "left_hip_roll_joint",
+      "right_hip_roll_joint",
+      "waist_roll_joint",
+      "left_hip_yaw_joint",
+      "right_hip_yaw_joint",
+      "waist_pitch_joint",
+      "left_knee_joint",
+      "right_knee_joint",
+      "left_shoulder_pitch_joint",
+      "right_shoulder_pitch_joint",
+      "left_ankle_pitch_joint",
+      "right_ankle_pitch_joint",
+      "left_shoulder_roll_joint",
+      "right_shoulder_roll_joint",
+      "left_ankle_roll_joint",
+      "right_ankle_roll_joint",
+      "left_shoulder_yaw_joint",
+      "right_shoulder_yaw_joint",
+      "left_elbow_joint",
+      "right_elbow_joint",
+      "left_wrist_roll_joint",
+      "right_wrist_roll_joint",
+      "left_wrist_pitch_joint",
+      "right_wrist_pitch_joint",
+      "left_wrist_yaw_joint",
+      "right_wrist_yaw_joint",
+      "left_hand_index_0_joint",
+      "left_hand_middle_0_joint",
+      "left_hand_thumb_0_joint",
+      "right_hand_index_0_joint",
+      "right_hand_middle_0_joint",
+      "right_hand_thumb_0_joint",
+      "left_hand_index_1_joint",
+      "left_hand_middle_1_joint",
+      "left_hand_thumb_1_joint",
+      "right_hand_index_1_joint",
+      "right_hand_middle_1_joint",
+      "right_hand_thumb_1_joint",
+      "left_hand_thumb_2_joint",
+      "right_hand_thumb_2_joint"
+    ],
+    "Go2": [
+      "FL_hip_joint",
+      "FR_hip_joint",
+      "RL_hip_joint",
+      "RR_hip_joint",
+      "FL_thigh_joint",
+      "FR_thigh_joint",
+      "RL_thigh_joint",
+      "RR_thigh_joint",
+      "FL_calf_joint",
+      "FR_calf_joint",
+      "RL_calf_joint",
+      "RR_calf_joint"
+    ],
+    "ShippingAMR": [
+      "left_wheel_joint",
+      "right_wheel_joint",
+      "left_swivel_joint",
+      "right_swivel_joint",
+      "lift_joint",
+      "left_caster_joint",
+      "right_caster_joint"
+    ]
+  },
+  "conveyor": {
+    "length_m": 6.0,
+    "width_m": 0.63,
+    "surface_height_m": 0.7713070983886721,
+    "contact_paths": [
+      "/World/ConveyorContact/Section_0",
+      "/World/ConveyorContact/Section_1",
+      "/World/ConveyorContact/Section_2"
+    ],
+    "default_speed_m_s": 0.0
+  },
+  "rack_shelf_heights_m": [
+    0.560162681503872,
+    1.110162681503872,
+    1.660162681503872
+  ],
+  "reachability": [
+    {
+      "robot": "InspectionFranka",
+      "target": "conveyor_hover",
+      "position_m": [
+        -0.7,
+        -2.0,
+        1.021307098388672
+      ],
+      "ik_success": true,
+      "collision_free_path_validated": false
+    },
+    {
+      "robot": "InspectionFranka",
+      "target": "conveyor_grasp",
+      "position_m": [
+        -0.7,
+        -2.0,
+        0.846307098388672
+      ],
+      "ik_success": true,
+      "collision_free_path_validated": false
+    },
+    {
+      "robot": "LoadingFranka",
+      "target": "conveyor_hover",
+      "position_m": [
+        2.0,
+        -2.0,
+        1.021307098388672
+      ],
+      "ik_success": true,
+      "collision_free_path_validated": false
+    },
+    {
+      "robot": "LoadingFranka",
+      "target": "conveyor_grasp",
+      "position_m": [
+        2.0,
+        -2.0,
+        0.846307098388672
+      ],
+      "ik_success": true,
+      "collision_free_path_validated": false
+    },
+    {
+      "robot": "LoadingFranka",
+      "target": "cargo_place",
+      "position_m": [
+        2.45,
+        -3.18,
+        0.395
+      ],
+      "ik_success": true,
+      "collision_free_path_validated": false
+    }
+  ],
+  "amr": "official Idealworks iw.hub; low cargo deck; Nav2 retargeting pending",
+  "policies_executed": false,
+  "carton_defects": "rigid geometry and surface markings, not deformable paper simulation"
+}

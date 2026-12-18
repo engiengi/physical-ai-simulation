@@ -1,0 +1,57 @@
+--- a/docker/run_docker.sh
++++ b/docker/run_docker.sh
+@@ -103,8 +103,8 @@
+         --build-arg WORKDIR="${WORKDIR}" \
+         --build-arg INSTALL_GROOT=$INSTALL_GROOT \
+         -t ${DOCKER_IMAGE_NAME}:${DOCKER_VERSION_TAG} \
+-        --file $SCRIPT_DIR/Dockerfile.isaaclab_arena \
+-        $SCRIPT_DIR/..
++        --file "$SCRIPT_DIR/Dockerfile.isaaclab_arena" \
++        "$SCRIPT_DIR/.."
+ fi
+ 
+ # Remove any exited containers
+@@ -112,11 +112,15 @@
+     docker rm $DOCKER_IMAGE_NAME-$DOCKER_VERSION_TAG > /dev/null
+ fi
+ 
++OPTIONAL_VOLUMES=()
+ add_volume_if_it_exists() {
+     local src="$1"
+     local dst="$2"
+-    [ -d "$src" ] && echo "-v $src:$dst"
++    if [ -d "$src" ]; then OPTIONAL_VOLUMES+=("-v" "$src:$dst"); fi
+ }
++add_volume_if_it_exists "$DATASETS_HOST_MOUNT_DIRECTORY" /datasets
++add_volume_if_it_exists "$MODELS_HOST_MOUNT_DIRECTORY" /models
++add_volume_if_it_exists "$EVAL_HOST_MOUNT_DIRECTORY" /eval
+ 
+ # If container is running, attach to it, otherwise start
+ if [ "$( docker container inspect -f '{{.State.Running}}' $DOCKER_IMAGE_NAME'-'$DOCKER_VERSION_TAG 2>/dev/null)" = "true" ]; then
+@@ -144,9 +148,7 @@
+                     "${NVIDIA_RUNTIME_ARGS[@]}"
+                     "--gpus=all"
+                     "-v" ".:${WORKDIR}"
+-                    $(add_volume_if_it_exists $DATASETS_HOST_MOUNT_DIRECTORY /datasets)
+-                    $(add_volume_if_it_exists $MODELS_HOST_MOUNT_DIRECTORY /models)
+-                    $(add_volume_if_it_exists $EVAL_HOST_MOUNT_DIRECTORY /eval)
++                    "${OPTIONAL_VOLUMES[@]}"
+                     "-v" "$HOME/.bash_history:/home/$(id -un)/.bash_history"
+                     "-v" "$HOME/.config/osmo:/home/$(id -un)/.config/osmo"
+                     "-v" "$HOME/.cache:/home/$(id -un)/.cache"
+--- a/docker/Dockerfile.isaaclab_arena
++++ b/docker/Dockerfile.isaaclab_arena
+@@ -125,6 +125,13 @@
+ # Install IsaacLab Arena (runtime + dev deps declared in setup.py)
+ RUN /isaac-sim/python.sh -m pip install -e "${WORKDIR}/[dev]"
+ 
++# Isaac Lab dependency installation can remove the bundled torch package.
++# Restore the ABI expected by the x86 GR00T flash-attn wheel, then check imports.
++RUN if [ "$(uname -m)" = "x86_64" ]; then \
++      /isaac-sim/python.sh -m pip install --ignore-installed --no-deps \
++        torch==2.10.0 torchvision==0.25.0 --index-url https://download.pytorch.org/whl/cu128; \
++    fi && /isaac-sim/python.sh -c 'import torch, torchvision; print(torch.__version__)'
++
+ # Set an alias to run the isaac lab python interpreter.
+ RUN echo "alias python='/isaac-sim/python.sh'" >> /etc/bash.bashrc
+ RUN echo "alias pip3='/isaac-sim/python.sh -m pip'" >> /etc/bash.bashrc

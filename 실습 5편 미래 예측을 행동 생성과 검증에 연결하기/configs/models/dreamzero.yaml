@@ -1,0 +1,4 @@
+server_url: ws://127.0.0.1:5000
+camera_order: [exterior_1, exterior_2, wrist]
+image_size: [320, 180]
+action_layout: droid_joint_position7_gripper1

@@ -1,0 +1,53 @@
+{
+  "purpose": "V7 prospective fresh test conditional on development supply nonregression and improvement. Candidate fixed, one comparison only; no retry or runner-up.",
+  "trials": [
+    {
+      "seed": 42000,
+      "robot_xy_offset_m": [
+        0.009,
+        -0.006
+      ],
+      "robot_yaw_offset_rad": -0.007
+    },
+    {
+      "seed": 42001,
+      "robot_xy_offset_m": [
+        -0.004,
+        0.009
+      ],
+      "robot_yaw_offset_rad": 0.006
+    },
+    {
+      "seed": 42002,
+      "robot_xy_offset_m": [
+        0.006,
+        0.005
+      ],
+      "robot_yaw_offset_rad": -0.005
+    },
+    {
+      "seed": 42003,
+      "robot_xy_offset_m": [
+        -0.009,
+        -0.003
+      ],
+      "robot_yaw_offset_rad": 0.004
+    },
+    {
+      "seed": 42004,
+      "robot_xy_offset_m": [
+        0.002,
+        -0.008
+      ],
+      "robot_yaw_offset_rad": 0.008
+    },
+    {
+      "seed": 42005,
+      "robot_xy_offset_m": [
+        -0.005,
+        0.004
+      ],
+      "robot_yaw_offset_rad": -0.003
+    }
+  ]
+}

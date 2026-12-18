@@ -1,0 +1,4 @@
+[
+  {"name": "D1_toaster_initial_AR4", "observation": "data/prepared/droid_episode_12/observation.json"},
+  {"name": "D2_toaster_midtask_AR4", "observation": "data/prepared/droid_episode_12_frame80/observation.json"}
+]

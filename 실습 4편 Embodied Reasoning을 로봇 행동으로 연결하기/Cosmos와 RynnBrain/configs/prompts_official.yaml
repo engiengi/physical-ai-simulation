@@ -1,0 +1,54 @@
+schema_version: 1
+profile: official
+
+cosmos:
+  situation_understanding: |-
+    What is the person doing with the skillet? What will the person likely do next in this situation?
+  temporal_localization: |-
+    List all action segments in the video.
+
+    Provide the result in json format with 'seconds' for time depiction for each event. Use keywords
+    'start', 'end' and 'caption' in the json output. Please list multiple events if applicable.
+
+    ```json
+    [
+      {"start": t_start, "end": t_end, "caption": EVENT1},
+      {"start": t_start, "end": t_end, "caption": EVENT2}
+    ]
+    ```
+  physical_plausibility: |-
+    Is this video physically plausible/possible according to your understanding of e.g. object
+    permanence, shape constancy (objects maintain shape over time), continuous trajectories of
+    objects? Assume it is the normal laws of physics.
+    Your answer should be based on the events in the video and ignore the quality of the simulation
+    engine. The rising wall is part of the experiment setup and should not be judged for plausibility.
+    (A) Possible
+    (B) Impossible
+
+rynnbrain:
+  object_grounding: |-
+    What appliance can be used to heat food quickly.
+    Generate coordinates for one object bounding box. Constraints: x1,y1,x2,y2 ∈ [0,1000].
+    Response must be in the format: <object> (x1, y1), (x2, y2) </object>
+  affordance_image: |-
+    Open the left cabinet door
+    Identify one affordance point and provide its normalized pixel coordinates. The x and y values
+    must be between 0 and 1000. Output format: <affordance> (x, y) </affordance>.
+  affordance_video: |-
+    Lift the patterned pillow on the far left of the sofa
+    Complete two tasks:
+    1. Key frame prediction
+    2. Single affordance point coordinates: (x, y)
+    Output format: <affordance> <frame n>: ...; (x, y) </affordance>
+    All coordinates normalized to 0-1000 range.
+  trajectory_image: |-
+    Open the white cabinet on the right side
+    Predict a trajectory comprising up to 10 key points. Return coordinates in the format
+    <trajectory> (x1, y1), (x2, y2), ... </trajectory> with all values normalized to the [0, 1000] range.
+  trajectory_video: |-
+    Move the black chopsticks from the container on the left to the metal rack on the right
+    First predict the frame containing the trajectory start point, then output up to 10 key trajectory
+    points as a list of tuples in the format: <trajectory> <frame n>: ...; (x1, y1), (x2, y2), ....
+    </trajectory> All coordinates must be normalized between 0 and 1000.
+  contact_point: |-
+    The robot needs to pick up the pen. Output the grasp pose.

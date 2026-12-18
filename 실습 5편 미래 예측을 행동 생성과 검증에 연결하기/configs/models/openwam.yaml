@@ -1,0 +1,6 @@
+server_url: ws://127.0.0.1:8848
+camera_order: [head, left_wrist]
+state_layout: libero_eef_xyz_rot6d_open_scale10
+state_dim: 10
+action_layout: libero_delta_xyz_rot6d_open_scale10
+action_dim: 10

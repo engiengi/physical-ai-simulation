@@ -1,0 +1,107 @@
+{
+  "description": "Industrial loading cell to north shipping consolidation bay; separate perimeter security patrol",
+  "shipping": [
+    [
+      7.0,
+      -3.4,
+      1.570796327
+    ],
+    [
+      7.0,
+      14.0,
+      3.141592654
+    ],
+    [
+      -3.0,
+      14.0,
+      1.570796327
+    ]
+  ],
+  "survey": [
+    [
+      7.5,
+      -3.4,
+      1.570796327
+    ],
+    [
+      7.5,
+      14.0,
+      3.141592654
+    ],
+    [
+      -3.0,
+      14.0,
+      -1.570796327
+    ],
+    [
+      -3.0,
+      5.0,
+      0.0
+    ],
+    [
+      7.5,
+      5.0,
+      -1.570796327
+    ],
+    [
+      7.5,
+      -3.4,
+      3.141592654
+    ],
+    [
+      3.05,
+      -3.4,
+      0.0
+    ]
+  ],
+  "patrol": [
+    [
+      3.0,
+      0.6
+    ],
+    [
+      3.0,
+      2.8
+    ],
+    [
+      6.8,
+      2.8
+    ],
+    [
+      8.5,
+      5.0
+    ],
+    [
+      8.5,
+      16.0
+    ],
+    [
+      -8.0,
+      16.0
+    ],
+    [
+      -8.0,
+      -9.0
+    ],
+    [
+      8.5,
+      -9.0
+    ],
+    [
+      8.5,
+      2.8
+    ],
+    [
+      3.0,
+      2.8
+    ]
+  ],
+  "shipping_bay": [
+    -3.0,
+    14.0
+  ],
+  "navigation_map_frame": "map",
+  "patrol_localization": "simulator pose; route velocity commands feed the unchanged learned RL policy",
+  "patrol_route_revision": "Return via the north side of the barrier, then x=3 aisle; no diagonal through posts",
+  "traffic": "Separate x=7.0 AMR / x=8.5 patrol aisles; Go2 requests zero velocity below 2m separation until AMR is 2.8m away. RL remains active."
+}

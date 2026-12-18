@@ -1,0 +1,36 @@
+# Predeclared course evaluation; a stratified subset, not the full leaderboard.
+run_id: libero_plus_object_20261015
+suite: libero_object
+selection_seed: 20261015
+variants_per_task_category: 2
+baseline_initial_states: [0, 1]
+n_action_steps: [50, 20, 10, 5]
+episode_length: 280
+image_size: 256
+video_fps: 20
+num_steps_wait: 10
+checkpoint: lerobot/pi05_libero_finetuned_v044
+checkpoint_revision: 7152f13e34c6c115d808aea0e5d08aca74eac14b
+weight_sha256: 877b3ec1130548b69af7f8aeef3ec9d3fc7738040f0b9beb490857ec970997ae
+libero_plus_commit: 4976dc30028e805ff8094b55501d532c48fec182
+compile_model: false
+prompt_source: bddl_language_instruction
+categories:
+  - Background Textures
+  - Camera Viewpoints
+  - Language Instructions
+  - Light Conditions
+  - Objects Layout
+  - Robot Initial States
+  - Sensor Noise
+objects:
+  - alphabet_soup
+  - bbq_sauce
+  - butter
+  - chocolate_pudding
+  - cream_cheese
+  - ketchup
+  - milk
+  - orange_juice
+  - salad_dressing
+  - tomato_sauce

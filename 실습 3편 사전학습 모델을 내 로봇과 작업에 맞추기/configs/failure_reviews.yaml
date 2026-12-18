@@ -1,0 +1,36 @@
+reviews:
+  - source: layout_ablation
+    model: base
+    task_id: 0
+    condition: layout_shift
+    state_id: task_00:layout_shift:2
+    manual_failure_stage: target_selection
+    manual_first_anomaly_step: 76
+    manual_marker_x: 465
+    manual_marker_y: 161
+    reviewed: true
+    review_notes: "손목 카메라가 우측의 다른 물체를 향하는 동안 목표 알파벳 수프 캔은 선택되지 않았다."
+
+  - source: object_suite
+    model: base
+    task_id: 0
+    condition: standard
+    state_id: task_00:standard:3
+    manual_failure_stage: grasp
+    manual_first_anomaly_step: 68
+    manual_marker_x: 363
+    manual_marker_y: 171
+    reviewed: true
+    review_notes: "그리퍼가 닫히는 과정에서 알파벳 수프 캔을 안정적으로 감싸지 못하고 옆으로 밀었다."
+
+  - source: action_steps
+    model: nsteps_05
+    task_id: 0
+    condition: layout_shift
+    state_id: task_00:layout_shift:5
+    manual_failure_stage: placement
+    manual_first_anomaly_step: 160
+    manual_marker_x: 384
+    manual_marker_y: 218
+    reviewed: true
+    review_notes: "목표 물체를 바구니 위까지 운반했지만 그리퍼가 release하지 않아 성공 조건을 만족하지 못했다."

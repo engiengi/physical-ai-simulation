@@ -1,0 +1,6 @@
+{
+  "checked_on": "2026-09-08",
+  "dreamzero": {"url": "https://github.com/dreamzero0/dreamzero.git", "commit": "ab790c198fbce33503358efbbd4187ce9a89adf3"},
+  "tau0": {"url": "https://github.com/sii-research/tau-0-wm.git", "commit": "a3e4c0fe58b88974ab6d9b1522af97e5e46be04d"},
+  "openwam": {"url": "https://github.com/OpenWAM-Official/OpenWAM.git", "commit": "fe0b01e370df19934bff9de704817feb7c279916"}
+}

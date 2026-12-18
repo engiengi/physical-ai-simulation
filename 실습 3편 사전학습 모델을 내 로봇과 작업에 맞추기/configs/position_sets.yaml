@@ -1,0 +1,34 @@
+workspace:
+  x: [-0.32, 0.32]
+  y: [-0.34, 0.34]
+  min_separation: 0.075
+  max_target_reach: 0.46
+# Content ablation: move only the instructed object. Keeping permutation at
+# zero isolates target-position sensitivity from the rest of the layout.
+target_shift:
+  - {id: target_0, target_xy: [-0.10, 0.08], permutation: 0}
+  - {id: target_1, target_xy: [0.10, 0.08], permutation: 0}
+  - {id: target_2, target_xy: [-0.10, -0.08], permutation: 0}
+  - {id: target_3, target_xy: [0.10, -0.08], permutation: 0}
+# Predeclared replacements used only when a requested position is invalid for
+# every canonical init state of a task. The manifest records the replacement ID.
+target_shift_reserve:
+  - {id: target_reserve_0, target_xy: [-0.06, 0.04], permutation: 0}
+  - {id: target_reserve_1, target_xy: [0.06, 0.04], permutation: 0}
+  - {id: target_reserve_2, target_xy: [-0.06, -0.04], permutation: 0}
+  - {id: target_reserve_3, target_xy: [0.06, -0.04], permutation: 0}
+  - {id: target_reserve_4, target_xy: [0.00, 0.08], permutation: 0}
+  - {id: target_reserve_5, target_xy: [0.00, -0.08], permutation: 0}
+# Same target offsets as target_shift, with distractors permuted as well.
+layout_shift:
+  - {id: layout_0, target_xy: [-0.10, 0.08], permutation: 1}
+  - {id: layout_1, target_xy: [0.10, 0.08], permutation: 2}
+  - {id: layout_2, target_xy: [-0.10, -0.08], permutation: 3}
+  - {id: layout_3, target_xy: [0.10, -0.08], permutation: 4}
+layout_shift_reserve:
+  - {id: layout_reserve_0, target_xy: [-0.06, 0.04], permutation: 1}
+  - {id: layout_reserve_1, target_xy: [0.06, 0.04], permutation: 2}
+  - {id: layout_reserve_2, target_xy: [-0.06, -0.04], permutation: 3}
+  - {id: layout_reserve_3, target_xy: [0.06, -0.04], permutation: 4}
+  - {id: layout_reserve_4, target_xy: [0.00, 0.08], permutation: 2}
+  - {id: layout_reserve_5, target_xy: [0.00, -0.08], permutation: 3}

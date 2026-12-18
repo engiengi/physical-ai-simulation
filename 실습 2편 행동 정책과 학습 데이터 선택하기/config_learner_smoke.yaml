@@ -1,0 +1,58 @@
+# Installation smoke only: one demonstration, two optimizer steps, one rollout.
+# Not the lecture's 50K/100K experiments or a meaningful policy comparison.
+project:
+  name: learner_smoke
+  output_dir: results/learner_smoke
+  seed: 42
+environment:
+  env_type: libero
+  task_name: libero_object
+  task_ids: [0]
+  control_mode: relative
+  max_parallel_tasks: 1
+  observation_height: 256
+  observation_width: 256
+  visible_render_backend: glfw
+  headless_render_backend: egl
+dataset:
+  repo_id: HuggingFaceVLA/libero
+  local_path: results/learner_smoke/dataset
+  num_episodes: 1
+simulation:
+  output_dir: results/learner_smoke/sim
+  steps: 120
+  fps: 30
+  action_mode: noop
+  play_after_save: false
+training:
+  device: cuda
+  steps: 2
+  batch_size: 2
+  save_freq: 2
+  eval_freq: 0
+  eval_episodes: 1
+policies:
+  act_smoke:
+    policy_type: act
+    repo_id: local/learner-act-smoke
+    output_dir: results/learner_smoke/train_act
+    steps: 2
+    save_freq: 2
+    mid_step: 1
+    final_step: 2
+  diffusion_smoke:
+    policy_type: diffusion
+    repo_id: local/learner-diffusion-smoke
+    output_dir: results/learner_smoke/train_diffusion
+    steps: 2
+    save_freq: 2
+    mid_step: 1
+    final_step: 2
+rollout:
+  num_trials: 1
+  batch_size: 1
+  save_video: true
+  show_window: false
+  mid_step: 1
+  final_step: 2
+  video_player: ffplay

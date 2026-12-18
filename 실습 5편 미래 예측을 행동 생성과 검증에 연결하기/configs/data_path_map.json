@@ -1,0 +1,11 @@
+{
+  "data/agibot_task7187_selected": "data/raw/agibot_task7187_selected",
+  "data/droid_lerobot": "data/raw/droid_lerobot",
+  "data/droid_ring_source": "data/raw/droid_ring_source",
+  "data/openwam_libero": "data/raw/openwam_libero",
+  "data/droid_episode_0_frame40": "data/prepared/droid_episode_0_frame40",
+  "data/droid_episode_12": "data/prepared/droid_episode_12",
+  "data/droid_episode_12_frame80": "data/prepared/droid_episode_12_frame80",
+  "data/tau0_observations": "data/prepared/tau0_observations",
+  "data/libero_examples": "data/prepared/libero_examples"
+}

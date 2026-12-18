@@ -1,0 +1,608 @@
+# 수강생 배포 파일만 추적합니다.
+*
+!/도구/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/
+!/실습 2편 행동 정책과 학습 데이터 선택하기/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/
+!/용어집/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/models/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/patches/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/
+!/실습 2편 행동 정책과 학습 데이터 선택하기/configs/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/data/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/licenses/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/maps/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/generated/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/official/
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/recorded/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/plus_camera_adaptation/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/data/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/configs/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/experiments/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/locks/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/machines/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/envs/
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/policies/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/data/official/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/checkpoint_provenance/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/cosmos/
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/rynnbrain/
+!/.distribution-files.txt
+!/.gitattributes
+!/.gitignore
+!/.gitmodules
+!/README.md
+!/도구/실습자료_복원.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/README.md
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/generated/.gitkeep
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/official/.gitkeep
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/data/recorded/.gitkeep
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/models/.gitkeep
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/patches/isaaclab-arena-local.patch
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/patches/isaaclab-quest-xr-anchor.patch
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/check_env.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/generate_mimic.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/replay_demo.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/run_gr00t.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/setup_arena.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/teleop.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/export_hdf5_reference_videos.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/gr00t_trace_io.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/index_episode_videos.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/inspect_dataset.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/quest_connection.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/quest_dataset.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/quest_media_relay.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/quest_preflight.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/render_gr00t_trace.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/summarize_evaluation.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/summarize_gr00t_trace.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/traced_gr00t_policy.py
+!/실습 2편 행동 정책과 학습 데이터 선택하기/README.md
+!/실습 2편 행동 정책과 학습 데이터 선택하기/config.yaml
+!/실습 2편 행동 정책과 학습 데이터 선택하기/config_horizon_student.json
+!/실습 2편 행동 정책과 학습 데이터 선택하기/config_learner_smoke.yaml
+!/실습 2편 행동 정책과 학습 데이터 선택하기/configs/horizon_act_template.json
+!/실습 2편 행동 정책과 학습 데이터 선택하기/configs/horizon_diffusion_template.json
+!/실습 2편 행동 정책과 학습 데이터 선택하기/horizon_ablation.py
+!/실습 2편 행동 정책과 학습 데이터 선택하기/requirements_learner_x86.txt
+!/실습 2편 행동 정책과 학습 데이터 선택하기/run_experiment.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/README.md
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/content.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/experiment.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/failure_adaptation_reference.json
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/failure_reviews.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/failure_reviews_unreviewed.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/libero_plus.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/plus_camera_adaptation/selection.json
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/configs/position_sets.yaml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/activate.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/constraints_x86.txt
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/install.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/install_python.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/install_system_ubuntu.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/prepare_assets.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/setup_imagemagick_user.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/environment/versions.txt
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/LIBERO-plus
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/lerobot
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/pyproject.toml
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/requirements.txt
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/00_check_runtime.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/01_list_tasks.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/02_interactive_rollout.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/12_eval_object_suite.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/13_eval_layout_ablation.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/14_analyze_failures.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/15_eval_action_steps.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/20_inspect_public_demonstration.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/21_eval_libero_plus.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/22_run_libero_plus_suite.sh
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/23_export_libero_plus_lecture.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/24_failure_adaptation.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/30_adapt_plus_views.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/34_export_plus_adaptation_lecture.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/35_inspect_post_success.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/36_inspect_collected_dataset.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/37_dataset_practice.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/_common.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/_content_common.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/__init__.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/config.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/content.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/envs/__init__.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/envs/libero_env.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/evaluation.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/metrics.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/observation.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/plus_evaluation.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/plus_manifest.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/plus_report.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/policies/__init__.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/policies/pi05_policy.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/positions.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/run_logging.py
+!/실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/src/pi05_robustness/video.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/README.md
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/cosmos_temporal_comparison.json
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/data_sources.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/experiment.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/models.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/official_examples.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/prompts_extended.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/configs/prompts_official.yaml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/data/official/.gitkeep
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/activate_common.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/activate_cosmos.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/activate_rynnbrain.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/bootstrap_learner_x86.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/cosmos_entry.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/requirements_x86_constraints.txt
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/setup_common.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/setup_cosmos.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/environment/setup_rynnbrain.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/audit_cosmos_official_input.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/cosmos_official_notebook.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/cosmos_temporal_comparison.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/course_cosmos_comparison.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/run_official.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/trajectory_followup.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/pyproject.toml
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/00_check_runtime.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/01_download_assets.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/03_stage_official_samples.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/10_run_cosmos.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/11_run_rynnbrain.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/20_validate_outputs.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/21_package_run.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/scripts/_bootstrap.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/__init__.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/__init__.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/config.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/coordinates.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/io.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/parsing.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/runtime.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/schema.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/video.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/common/visualization.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/cosmos/__init__.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/cosmos/runner.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/rynnbrain/__init__.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/src/embodied_reasoning/rynnbrain/runner.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/README.md
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/configs/default.json
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/constraints.txt
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/requirements.txt
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/cloud_gui.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/setup.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/setup_brev.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/sim.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/scripts/web.sh
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/app.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/common.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_materials.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_progress.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_rules.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_run.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_scenes.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_sim.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_smoke.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/coop_validate.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/drawer_motion.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/index.html
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/live_recovery.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/presentation.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/progress_figure.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/recovery.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/scenario_materials.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/scenario_rules.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/scenario_run.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/scenario_sim.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/simulation.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/transport_geometry.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/transport_scene.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/transport_smoke.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/validate_recording.py
+!/실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/README.md
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/README.md
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/checkpoint_provenance/robotwin_dual_system_joint_self_attention.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/checkpoint_provenance/robotwin_dual_system_joint_self_attention_isolated.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/checkpoint_provenance/robotwin_dual_system_joint_self_attention_mutual.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/checkpoint_provenance/robotwin_dual_system_joint_self_attention_video_sees_action.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/attention/fixed_instructions.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/data_path_map.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/experiments/catalog.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/experiments/dreamzero_autoregressive.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/experiments/dreamzero_same_action.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/locks/dreamzero_sim.lock.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/locks/upstream.lock.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/machines/example.json
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/dreamzero.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/openwam.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/openwam_comparison.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/openwam_inference.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/openwam_robotwin.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/tau0_simulator.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/configs/models/tau0_vam.yaml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/data/README.md
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/lab.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/pyproject.toml
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/bootstrap_dreamzero_d4_cloud.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/bootstrap_learner_x86.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/constraints_common_x86.txt
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/constraints_dreamzero_sim_build.txt
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/constraints_openwam_x86.txt
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/dreamzero_loopback.patch
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/dreamzero_websocket_compat.patch
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_common.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_dreamzero.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_dreamzero_sim.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_dreamzero_toolkit.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_openwam.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/install_tau0.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/requirements_robotwin_blackwell.txt
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/requirements_tau0_spark.txt
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/robotwin_camera_shader.patch
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/robotwin_denoiser.patch
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/robotwin_fixed_instructions.patch
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/robotwin_python_debug.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/run_learner_attention.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/cli.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/action_utils.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/attention_results.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/clock_audit.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/io.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/media_archive.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/metrics.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/observation.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/process.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/runner.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/stream_video.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/ttc.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/video_utils.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/visualization.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/websocket_client.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/load_droid_episode.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/load_episode.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/prepare_dreamzero_ring.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/prepare_openwam_libero.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/prepare_robotwin_instructions.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/prepare_tau0_agibot.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/datasets/relocate_observations.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/audit_media_results.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/audit_tau0_inputs.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/compare_openwam.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/compare_openwam_attention.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/dreamzero_same_action.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/eval_dreamzero_sim.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/eval_openwam_libero.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/eval_openwam_robotwin.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/eval_tau0_selection.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/evaluate.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/validate_dreamzero_ring.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/verify_layout.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/adapters.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/dreamzero_sim_worker.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/openwam_export.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/models/tau0_server.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_attention_comparison.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_dreamzero_autoregressive_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_dreamzero_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_dreamzero_request_comparison.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_dreamzero_sim_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_dreamzero_sim_summary.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_manuscript_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_robotwin_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_same_action_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_stove_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/build_tau0_materials.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/collect_dreamzero_sim_predictions.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/make_report.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/package.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/visualize_dreamzero.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/capture_dreamzero_auxiliary.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/capture_runtime.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/check_dreamzero_collectives.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/configure_tau0.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/configure_tau0_ttc.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/doctor.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/download_models.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/extract_agibot_challenge.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/install_dreamzero_h100.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/manage.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/prepare_dreamzero_sim.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/prepare_learner_assets.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/run_dreamzero_d4_server.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/smoke_dreamzero_sim.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/setup/spark_runtime.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/__init__.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/cpu_smoke.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/dreamzero_autoregressive.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_dreamzero.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_dreamzero_real.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_dreamzero_ring.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_openwam.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_openwam_stove_closed_loop.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_tau0_simulator.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_tau0_ttc.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/run_tau0_vam.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/serve.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/README.md
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/Dockerfile.nav2
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/cube20_retry_fixture.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/factory_v2.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_adaptation_evaluation_v6.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_adaptation_evaluation_v7_fresh.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_course_reproduction.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_joint_order.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_lecture_capture_retries_final.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_online_failure_open_cut_top_v3.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_original_action_bounds.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_sim_joint_order.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/go2_localization.launch.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/nav2_iwhub.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/nav2_iwhub_long.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/patrol_calm.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/patrol_factory_obstacles_v13.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/pi05_adaptation_study_v2.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/pi05_libero_object_initial.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/runtime.lock.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/slam_warehouse_survey.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/warehouse_map_calibration.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/warehouse_routes.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/warehouse_survey.launch.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/README.md
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/asset.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/carrier.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/factory_trial.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/kinematics.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/layout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/mission.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/model_worker.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/motion_profile.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/output_permissions.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/perception.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/protocol.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/report_factory.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/run_factory.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/status.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/active_carton_inspection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/amr_qr_dock.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/build_factory.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/build_factory_map.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/carton_inspection_cell.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/carton_reasoner_server.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/collect_cube_demonstrations.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/connected_factory.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/conveyor_guides.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/evaluate_cube_policy.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_adaptation_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_carry_correction_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_carry_navigation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_cell_independent.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_constrained_release_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_contact_carry_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_online_failure_collection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_policy_server.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_support_release_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/go2_obstacle_patrol.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/go2_patrol.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/go2_speed.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/industrial_loading_cell.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/inspection_framing.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/nav2_client.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/nova_navigation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/person_server.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/pi05_franka.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/pi05_server.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/preview_factory.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/train_cube_pi05.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/train_g1_adaptation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/vla_carton_independent.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/__init__.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/active_inspection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/amr_ros.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/arm_reject.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/camera_capture.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/cargo_metrics.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/carton_rgbd.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/carton_squaring.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/carton_vision.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/contact_geometry.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/conveyor_guides.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/demo_quality.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/evidence.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/full_supply.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_arm_kinematics.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_course_fixtures.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_homie.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_offline_release_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_recovery.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_standalone_policy.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_supply_policy.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_training_sampling.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/go2_controller.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/go2_localization.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/grasp_assist.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/grasp_geometry.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/industrial_cell.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/inspection_layout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/layout_assets.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/learning_conditions.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/lidar_localization.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/manipulation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/map_frames.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/output_paths.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/patrol_environment.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/patrol_planner.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/patrol_vision.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/pi05_frames.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/pi05_queue.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/production_fixtures.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/qr_detection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/qr_docking.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/reject_station.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/rgbd_geometry.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/runtime_config.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/scenario_person.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/scene_dressing.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/station_calibration.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/supply_contacts.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/tasks.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/timing.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/vacuum_tool.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/vla_loading.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/wheel_odometry.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/licenses/IsaacLab-Arena-Apache-2.0.txt
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/licenses/IsaacLab-BSD-3-Clause.txt
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/maps/factory_v2.png
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/maps/factory_v2.yaml
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory_full.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory_guided.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory_industrial_loading.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory_robots.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scenes/factory_v2.usda
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/check_course_files.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/configure_course_runtime.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/encode_active_inspection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/encode_run.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/gui_viewer.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/inspect_learning_data.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/learning_practice.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/monitor_resources.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/open_gui.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/prepare_course_workspace.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/prepare_g1_adaptation_data.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/prepare_g1_course_assets.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/prepare_supply_fixture.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/report_connected_run.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/report_independent_run.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/report_industrial_run.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/reproduce_g1_course.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/review_active_inspection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/run_industrial_cell.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/run_loading_practice.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/run_navigation_feedback.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/setup_navigation_source.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/start_runtimes.py
+!/용어집/피지컬AI_용어집_v9.pdf
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_adaptation_development_v4.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_adaptation_evaluation_v4.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/tests/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/g1_course.json
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/audit_g1_official_lerobot.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/export_g1_official_lerobot.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_clean_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_continuous_navigation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_diverse_policy_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_diverse_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_diverse_teacher_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_feedback_support_release.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_forward_carry_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_forward_navigation.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_fresh_audit_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_replanning_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_review_grasp_settle.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_review_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experiments/g1_teacher_review_rollout.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_diverse_demo_contract.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_eval_recovery.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_replanning_study.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_collection_helpers.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_common.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_evaluate.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_quality.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_seal.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_teacher.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/g1_course_teacher_support.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/tests/test_g1_course_workflow.py
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/patches/isaaclab-arena-learner-runtime.patch
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/g1_model_selection.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/assets/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/assets/fonts/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/assets/fonts/DejaVuSans-Bold.ttf
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/assets/fonts/LICENSE-DejaVu.txt
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/scripts/prepare_brev_aws_driver.sh
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/scripts/curobo_warp13.patch
+
+
+# 실시간 조작 실습 실행 파일
+!/도구/course_desktop.sh
+!/실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/run_policy_live.py
+!/실습 2편 행동 정책과 학습 데이터 선택하기/live_policy.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/live_practice.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/common/optional_video.py
+!/실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/evaluation/robotwin_live.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/live_practice.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/factory/learner_settings.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/navigation_student.json
+
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/prompts/
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/configs/prompts/carton_facts_v4.txt
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/learner_experiment.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/dataset_browser.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/reinspect_cartons.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/scripts/review_experiment.py
+!/실습 6편 내 작업환경에 맞는 로봇과 시스템 설계/experimental/spot_arm_cleanup/student_commands.py
+!실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/tools/generate_mimic_student.py
+!실습 2편 행동 정책과 학습 데이터 선택하기/student_review.py
+!실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/student_plan.py
+!실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Cosmos와 RynnBrain/experiments/plan_guard.py
+!실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/student_settings.py
+!실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/configs/student_experiment.json
+!실습 4편 Embodied Reasoning을 로봇 행동으로 연결하기/Gemini 로봇 실행/src/review_runs.py
+!실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/reporting/student_evidence.py
+!실습 5편 미래 예측을 행동 생성과 검증에 연결하기/src/wam/workflows/candidate_selection_lesson.py
+!실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/scripts/38_student_comparison.py

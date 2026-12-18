@@ -1,0 +1,6 @@
+[
+  {
+    "name": "cube_AR4",
+    "observation": "outputs/runs/DreamZero_same_action/cube/input/observation.json"
+  }
+]

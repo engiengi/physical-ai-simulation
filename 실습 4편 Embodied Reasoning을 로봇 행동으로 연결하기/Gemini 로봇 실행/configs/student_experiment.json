@@ -1,0 +1,9 @@
+{
+  "perturb_tick": 60,
+  "shift_scale": 1.0,
+  "frame_interval": 1.1,
+  "turn_timeout": 60.0,
+  "max_seconds": 240.0,
+  "drawer_close_fraction": 1.0,
+  "patrol_trigger_x": 0.8
+}

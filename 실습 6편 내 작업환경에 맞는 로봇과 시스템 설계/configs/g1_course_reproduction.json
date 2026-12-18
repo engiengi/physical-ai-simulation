@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "model": "GR00T N1.6 + Homie",
+  "bundle_url": "https://drive.google.com/drive/folders/1mLPnYCe8-XAUwZ90g9JzboWGnbT8YjBn",
+  "data": "outputs/training/g1_factory_adaptation_data_05",
+  "dataset_files": {
+    "samples.jsonl": "4bf20255ea7f7ee10d7fa14e1c5d4ac29880f17d580e471ec9d849a4c6e6bd36",
+    "manifest.json": "a496abe7b6105531a32b8ff9a71f18aee502bb931483e49708b261780112486b"
+  },
+  "episodes": 77,
+  "episode_splits": {"train": 48, "validation": 29},
+  "samples": 3613,
+  "base_repository": "nvidia/GN1x-Tuned-Arena-G1-Loco-Manipulation",
+  "base_revision": "gn1_6",
+  "base_host_path": "../실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/models/isaaclab_arena/locomanipulation_tutorial/checkpoint-20000",
+  "base_container_path": "/models/isaaclab_arena/locomanipulation_tutorial/checkpoint-20000",
+  "base_files": {
+    "model-00001-of-00002.safetensors": "29d7dc38f4fada7e8c1265f6ac7a938a30209d8d3271b8760e973ec506bb2ef7",
+    "model-00002-of-00002.safetensors": "be6a1dc023b99a4e9b0562dbf1660a216298815177151ca42c8a18c75876fe63",
+    "config.json": "acd7f0cd662a02641f191273ec887e5a9619d1b91148f4dcebc2bab675435772",
+    "statistics.json": "eada86fedb750c110c78d59adde68db13972e8aa3dc6aa88deb26517e442214e",
+    "processor_config.json": "aac04e5ee23a98d69536ed5e0aa372b75cca89501035199ffed28b778d262a00",
+    "embodiment_id.json": "c6d8153e98bf568a9770ce8c439f959272a7ee555b77a5666200641da14fc128"
+  },
+  "training_args": ["--steps", "600", "--batch-size", "4", "--lr", "0.00002", "--seed", "771", "--balanced-phases", "--train-scope", "decoder", "--retention-transport", "2", "--retention-release", ".05"],
+  "recipes": {
+    "development": {"path": "configs/g1_adaptation_evaluation_v6.json", "sha256": "e0af21969d9f6479c99e52bd1f8b853999dfe67fda0d2d794cf0a54d6f433e98"},
+    "holdout": {"path": "configs/g1_adaptation_evaluation_v7_fresh.json", "sha256": "fb43680920e0258a28c040574c013572d191eab1ed8abff98ce95260452305ad"}
+  },
+  "max_actions": 2500,
+  "controller_files": {
+    "models/g1_homie/stand.onnx": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+    "models/g1_homie/walk.onnx": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+  },
+  "reference_counts": {
+    "development": {"before": {"normal": 2, "open_cut_top": 3}, "after": {"normal": 3, "open_cut_top": 5}},
+    "holdout": {"before": {"normal": 1, "open_cut_top": 2}, "after": {"normal": 2, "open_cut_top": 2}}
+  }
+}

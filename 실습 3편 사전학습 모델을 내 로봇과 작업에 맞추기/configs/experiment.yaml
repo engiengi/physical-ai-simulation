@@ -1,0 +1,14 @@
+seed: 20260730
+checkpoint: lerobot/pi05_libero_finetuned_v044
+suite: libero_object
+task_query: pick up the alphabet soup and place it in the basket
+task_id: null
+fps: 10
+episode_length: 280
+image_size: 256
+control_mode: relative
+settle_steps: 15
+evaluation:
+  save_all_failures: true
+  save_successes: true
+conditions: [standard, target_shift, layout_shift]

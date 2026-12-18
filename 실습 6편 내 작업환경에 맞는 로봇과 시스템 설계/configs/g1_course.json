@@ -1,0 +1,2068 @@
+{
+  "version": 1,
+  "model": "GR00T N1.6 + Homie",
+  "data": "course/data/g1_teacher82/dataset",
+  "teacher": "course/data/g1_teacher82/references",
+  "upstream_commit": "e29d8fc50b0e4745120ae3fb72447986fe638aa6",
+  "upstream_files": {
+    "gr00t/experiment/launch_finetune.py": "13a78d46e38f4a2f5cb5996741595c26350eb2a1bd220d2b8308462235365804",
+    "gr00t/experiment/experiment.py": "136a206a181e427fe45845631e69c954db0f21b8292b1795a775474afbd6d815",
+    "gr00t/configs/finetune_config.py": "92b85ac27554ceccbbdd738e1c52c42878121b76a1223abac2876eee7bf154ac",
+    "gr00t/data/dataset/sharded_single_step_dataset.py": "29392473cf5af091974a3fc0247845e6372d406ff100efc3d5c00a8d3217f1e0",
+    "gr00t/data/dataset/factory.py": "04a6624de5e1eced804ae8886c803bb402f25509952f5de34e4ea1e59fbb4211",
+    "gr00t/model/gr00t_n1d6/setup.py": "a534379c68ace30485bbde2c171b1512e5a5d52836b3adcfc4ad12f898d3007c"
+  },
+  "base_host_path": "../실습 1편 Unitree G1과 Isaac Lab으로 경험하는 Physical AI 파이프라인/models/isaaclab_arena/locomanipulation_tutorial/checkpoint-20000",
+  "base_container_path": "/models/isaaclab_arena/locomanipulation_tutorial/checkpoint-20000",
+  "base_files": {
+    "model-00001-of-00002.safetensors": "29d7dc38f4fada7e8c1265f6ac7a938a30209d8d3271b8760e973ec506bb2ef7",
+    "model-00002-of-00002.safetensors": "be6a1dc023b99a4e9b0562dbf1660a216298815177151ca42c8a18c75876fe63",
+    "config.json": "acd7f0cd662a02641f191273ec887e5a9619d1b91148f4dcebc2bab675435772",
+    "statistics.json": "eada86fedb750c110c78d59adde68db13972e8aa3dc6aa88deb26517e442214e",
+    "processor_config.json": "aac04e5ee23a98d69536ed5e0aa372b75cca89501035199ffed28b778d262a00",
+    "embodiment_id.json": "c6d8153e98bf568a9770ce8c439f959272a7ee555b77a5666200641da14fc128"
+  },
+  "controller_files": {
+    "models/g1_homie/stand.onnx": "f645da599d4ca3d29ed273c8f4712620bb680d34977469ca3aeabe5bb9631c18",
+    "models/g1_homie/walk.onnx": "7c82255b6905ffcc4468fa7f8ddcf7b70db168cf1042107ccab887cb6a8e5407"
+  },
+  "training": {
+    "steps": 2000,
+    "save_steps": [
+      500,
+      1000,
+      1500,
+      2000
+    ],
+    "microbatch": 2,
+    "accumulation": 16,
+    "learning_rate": 0.0001,
+    "weight_decay": 0.00001,
+    "warmup_ratio": 0.05
+  },
+  "data_contract": {
+    "episodes": 82,
+    "by_variant": {
+      "normal": 42,
+      "open_cut_top": 40
+    },
+    "samples": 6533,
+    "samples_sha256": "6acddeda547ea939db6ae69cfc3e903fd1ab7ec1fbbdb1a2a54fba6c1be0acd8",
+    "source_split": {
+      "train": 74,
+      "heldout": 8
+    },
+    "anchors": {
+      "train": 5898,
+      "heldout": 635
+    }
+  },
+  "evaluation": {
+    "development": [
+      {
+        "recipe": {
+          "seed": 951000,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0037170220645508815,
+            -0.0011651027647906187,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.006345950764774743,
+          "condition_id": "development_000"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951001,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0013453420133798166,
+            0.004086176371186848,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.000014324308962100282,
+          "condition_id": "development_001"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951002,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0018858840664025011,
+            0.004215136253280779,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.00013979074769163678,
+          "condition_id": "development_002"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951003,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003684454384758076,
+            -0.003996345699120267,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0025089169957324773,
+          "condition_id": "development_003"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951004,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0018856513337586513,
+            -0.00004762917660736544,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.002842650983027847,
+          "condition_id": "development_004"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951005,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.00032558355728449454,
+            -0.003307378596359928,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.00642947222036775,
+          "condition_id": "development_005"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951006,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0007522005399831777,
+            -0.0011650953062032122,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0017845136944521136,
+          "condition_id": "development_006"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951007,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00036400214526044125,
+            0.0043338009346810995,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.003344008379158587,
+          "condition_id": "development_007"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951008,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.004178740860999422,
+            -0.00201723213472602,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.00024074475257519594,
+          "condition_id": "development_008"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951009,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0005423726648681373,
+            0.0006754055915715014,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.005712395094847644,
+          "condition_id": "development_009"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951010,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00018745719830853737,
+            -0.0009289786320054328,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004979993721224164,
+          "condition_id": "development_010"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951011,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0028832401701256293,
+            -0.0005104013466297377,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0025547853148796245,
+          "condition_id": "development_011"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951012,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00188095397261094,
+            0.003812082359344305,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0042611749306335185,
+          "condition_id": "development_012"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951013,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0011227018731156902,
+            0.003367679202650956,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0007025896161883243,
+          "condition_id": "development_013"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951014,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0011676866308155398,
+            -0.0014123966768865613,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.008450536240240784,
+          "condition_id": "development_014"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951015,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.004797647591786687,
+            -0.000989990120957007,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004949791690918241,
+          "condition_id": "development_015"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951016,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.002453046674255519,
+            0.0012353703436075248,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.00011530064265636263,
+          "condition_id": "development_016"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951017,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0018472598968725029,
+            0.00426291977289379,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.006246327512652514,
+          "condition_id": "development_017"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 951018,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.004892918569776468,
+            -0.0007429717128886581,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.005782506730079427,
+          "condition_id": "development_018"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 951019,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.00436916342420457,
+            0.0005275182529080437,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.004355598711424685,
+          "condition_id": "development_019"
+        },
+        "variant": "open_cut_top"
+      }
+    ],
+    "confirmation": [
+      {
+        "recipe": {
+          "seed": 952000,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0018245417833519665,
+            -0.00017415151479668184,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0014201456605814605,
+          "condition_id": "confirmation_000"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952001,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.004592396546969526,
+            0.00244412291724066,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.006865975507600932,
+          "condition_id": "confirmation_001"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952002,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0035172966087307013,
+            0.004391350001693501,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.006696308111671078,
+          "condition_id": "confirmation_002"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952003,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0005305486492091097,
+            0.0005012157535479135,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0026836007052104087,
+          "condition_id": "confirmation_003"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952004,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0034037827253931728,
+            -0.0024993451450797534,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0032513450763754772,
+          "condition_id": "confirmation_004"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952005,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0031193689755043474,
+            0.0015568255277532148,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.003999711741559193,
+          "condition_id": "confirmation_005"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952006,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0013453754940754258,
+            0.003273349538665176,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0033429570341656275,
+          "condition_id": "confirmation_006"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952007,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0020601485998830217,
+            -0.003266032496973851,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.003347498024083893,
+          "condition_id": "confirmation_007"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952008,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.00202695419917699,
+            -0.0004504012857702959,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0009956926921493945,
+          "condition_id": "confirmation_008"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952009,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.004914056905399666,
+            -0.004666427687483102,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.007490275713960555,
+          "condition_id": "confirmation_009"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952010,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00469442372168112,
+            -0.001677125297614678,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0013416714713749885,
+          "condition_id": "confirmation_010"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952011,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0012720175964357093,
+            0.003590247923814267,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0066565819361481815,
+          "condition_id": "confirmation_011"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952012,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.00017145062305540162,
+            0.004937916276287524,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.001860811252758686,
+          "condition_id": "confirmation_012"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952013,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.003067166718045266,
+            -0.0003560770766633248,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.007332087262703376,
+          "condition_id": "confirmation_013"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952014,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0034076643332713536,
+            0.0020058130124945015,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0005222514909643296,
+          "condition_id": "confirmation_014"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952015,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0008732805415395924,
+            0.0016825723758535057,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.007323262106415766,
+          "condition_id": "confirmation_015"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952016,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0028393979329333985,
+            0.00007422639867321525,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.001791966156069657,
+          "condition_id": "confirmation_016"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952017,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0019369972695926167,
+            0.004257186545647354,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0005797968107582683,
+          "condition_id": "confirmation_017"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952018,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0024702355087939318,
+            0.002066361588606136,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004528789150458519,
+          "condition_id": "confirmation_018"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952019,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.003697498703690031,
+            -0.0008697968889817042,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0017127548762556968,
+          "condition_id": "confirmation_019"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952020,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0029180686969847982,
+            0.0009585203147433633,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.00409146392183918,
+          "condition_id": "confirmation_020"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952021,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.004911994942520834,
+            -0.001560052534091908,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.005700808860341938,
+          "condition_id": "confirmation_021"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952022,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0023303697424887147,
+            0.0024471208082668143,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.005449792980457027,
+          "condition_id": "confirmation_022"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952023,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0008690791777352701,
+            0.0003176473918377644,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0030888776140240272,
+          "condition_id": "confirmation_023"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952024,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0024712423341253977,
+            -0.0017783567639350186,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0022727984138683696,
+          "condition_id": "confirmation_024"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952025,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003469959977938958,
+            0.0033630107226623367,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0028354645764641397,
+          "condition_id": "confirmation_025"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952026,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003974104683249522,
+            0.0005170258719333458,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0010840488799591444,
+          "condition_id": "confirmation_026"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952027,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0004263941861192763,
+            -0.0026337406632142234,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004340390590536956,
+          "condition_id": "confirmation_027"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952028,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0021859718784874283,
+            0.004863449344682973,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.002579444235592287,
+          "condition_id": "confirmation_028"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952029,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.001720358194128759,
+            0.0020163015480820267,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0028865524570158545,
+          "condition_id": "confirmation_029"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952030,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.004286037136693155,
+            0.003900645420240546,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0074649488905691366,
+          "condition_id": "confirmation_030"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952031,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.004272056396758199,
+            -0.0002403121037006647,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004628997443548562,
+          "condition_id": "confirmation_031"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952032,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0015337720401921596,
+            -0.0032282089211482044,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0011260406181769055,
+          "condition_id": "confirmation_032"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952033,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.002899108876305786,
+            -0.0012124447684623654,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0055194768386737595,
+          "condition_id": "confirmation_033"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952034,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003028255052948549,
+            -0.00411350811841458,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0007820967197504827,
+          "condition_id": "confirmation_034"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952035,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0033739259473655045,
+            0.0018744846833839415,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.006376549142035582,
+          "condition_id": "confirmation_035"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952036,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003419478681315837,
+            -0.0001384093465907274,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.002811016218301947,
+          "condition_id": "confirmation_036"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952037,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.002070463882394005,
+            -0.0004070900708149968,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.00021422653387367582,
+          "condition_id": "confirmation_037"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952038,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00368321955452455,
+            0.0048759962940491995,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.006667436465990987,
+          "condition_id": "confirmation_038"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952039,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0036205770036474025,
+            -0.004539081412102928,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0013827328513862525,
+          "condition_id": "confirmation_039"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952040,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0011320979967716959,
+            -0.004373423167885511,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.00019160350621353836,
+          "condition_id": "confirmation_040"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952041,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.004923780949236288,
+            0.004058048970540083,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.002814506497656088,
+          "condition_id": "confirmation_041"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952042,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.003917022329770497,
+            0.0032425260724698894,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.00847109358623528,
+          "condition_id": "confirmation_042"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952043,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003204560057024295,
+            -0.002916233509699532,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.006880282453051174,
+          "condition_id": "confirmation_043"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952044,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.0005104178973099685,
+            0.0011951229408337484,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.008331936388498579,
+          "condition_id": "confirmation_044"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952045,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.003011552528825916,
+            -0.004911090415170764,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.007818554157117536,
+          "condition_id": "confirmation_045"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952046,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.00030089271865705886,
+            -0.00012033588596828144,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.0025542887201417657,
+          "condition_id": "confirmation_046"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952047,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            0.004846122990310157,
+            0.0032443520195977347,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0062001134396785906,
+          "condition_id": "confirmation_047"
+        },
+        "variant": "open_cut_top"
+      },
+      {
+        "recipe": {
+          "seed": 952048,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.000813352534637715,
+            -0.0025648805478855918,
+            0
+          ],
+          "carton_yaw_offset_rad": -0.0023879940766723673,
+          "condition_id": "confirmation_048"
+        },
+        "variant": "normal"
+      },
+      {
+        "recipe": {
+          "seed": 952049,
+          "source_group": "measured_carry_47003",
+          "split": "train",
+          "robot_xy_offset_m": [
+            -0.008,
+            -0.006
+          ],
+          "robot_yaw_offset_rad": 0.012,
+          "crouch_height_m": 0.64,
+          "carry_measured_feedback": true,
+          "carry_control_mode": "measured_ik",
+          "carry_squeeze_roll_rad": 0,
+          "carry_cargo_navigation_pi": true,
+          "carry_lift_m": 0.025,
+          "carry_preload_m": 0.003,
+          "carry_navigation_start_step": 100,
+          "carton_offset_m": [
+            -0.0018548093727936798,
+            -0.0008718972121617005,
+            0
+          ],
+          "carton_yaw_offset_rad": 0.004468747397985251,
+          "condition_id": "confirmation_049"
+        },
+        "variant": "open_cut_top"
+      }
+    ],
+    "horizon": 50,
+    "max_actions": 2500,
+    "carton_size_m": [
+      0.2,
+      0.2,
+      0.2
+    ]
+  },
+  "reference_results": {
+    "selection": {
+      "baseline": 15,
+      "checkpoint_500": 15,
+      "checkpoint_1000": 18,
+      "checkpoint_1500": 20,
+      "checkpoint_2000": 20
+    },
+    "confirmation": {
+      "baseline": {
+        "normal": {
+          "n": 25,
+          "delivery": 16,
+          "upright": 13
+        },
+        "open_cut_top": {
+          "n": 25,
+          "delivery": 19,
+          "upright": 14
+        }
+      },
+      "checkpoint_1500": {
+        "normal": {
+          "n": 25,
+          "delivery": 25,
+          "upright": 25
+        },
+        "open_cut_top": {
+          "n": 25,
+          "delivery": 25,
+          "upright": 25
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "workstation": {
+    "python": ".venv_lab/bin/python"
+  },
+  "spark": {
+    "python": ".venv_tau0_spark/bin/python",
+    "openwam_python": ".venv_openwam_spark/bin/python",
+    "tau0_vam_python": ".venv_tau0_spark/bin/python",
+    "tau0_simulator_python": ".venv_tau0_spark/bin/python"
+  },
+  "brev": {
+    "python": ".venv_dreamzero/bin/python"
+  }
+}

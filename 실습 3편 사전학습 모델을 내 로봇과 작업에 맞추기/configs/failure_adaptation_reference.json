@@ -1,0 +1,1798 @@
+{
+  "selection": {
+    "object": "orange_juice",
+    "category": "Robot Initial States",
+    "successes": 1,
+    "total": 8,
+    "by_n": {
+      "5": [
+        0,
+        2
+      ],
+      "10": [
+        0,
+        2
+      ],
+      "20": [
+        1,
+        2
+      ],
+      "50": [
+        0,
+        2
+      ]
+    }
+  },
+  "ranking": [
+    {
+      "object": "orange_juice",
+      "category": "Robot Initial States",
+      "successes": 1,
+      "total": 8,
+      "by_n": {
+        "5": [
+          0,
+          2
+        ],
+        "10": [
+          0,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Camera Viewpoints",
+      "successes": 3,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          0,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Light Conditions",
+      "successes": 3,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Camera Viewpoints",
+      "successes": 3,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Objects Layout",
+      "successes": 4,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Robot Initial States",
+      "successes": 4,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Robot Initial States",
+      "successes": 4,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Language Instructions",
+      "successes": 4,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Camera Viewpoints",
+      "successes": 5,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Background Textures",
+      "successes": 5,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Camera Viewpoints",
+      "successes": 5,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Language Instructions",
+      "successes": 5,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Camera Viewpoints",
+      "successes": 5,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Objects Layout",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Sensor Noise",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Camera Viewpoints",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Objects Layout",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Robot Initial States",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Camera Viewpoints",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Objects Layout",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Robot Initial States",
+      "successes": 6,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Language Instructions",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Robot Initial States",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          1,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Language Instructions",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Robot Initial States",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Sensor Noise",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Language Instructions",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Camera Viewpoints",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          1,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Language Instructions",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "ketchup",
+      "category": "Sensor Noise",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Sensor Noise",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Camera Viewpoints",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          1,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Background Textures",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Language Instructions",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Robot Initial States",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Sensor Noise",
+      "successes": 7,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "alphabet_soup",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "bbq_sauce",
+      "category": "Sensor Noise",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Language Instructions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "butter",
+      "category": "Sensor Noise",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Language Instructions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "chocolate_pudding",
+      "category": "Robot Initial States",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Camera Viewpoints",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Robot Initial States",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "cream_cheese",
+      "category": "Sensor Noise",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Language Instructions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "milk",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "orange_juice",
+      "category": "Sensor Noise",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "salad_dressing",
+      "category": "Sensor Noise",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Background Textures",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Light Conditions",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "object": "tomato_sauce",
+      "category": "Objects Layout",
+      "successes": 8,
+      "total": 8,
+      "by_n": {
+        "5": [
+          2,
+          2
+        ],
+        "10": [
+          2,
+          2
+        ],
+        "20": [
+          2,
+          2
+        ],
+        "50": [
+          2,
+          2
+        ]
+      }
+    }
+  ],
+  "source_results_sha256": "697d848484f7d2a4be0e051b85716a2628feb78fb8445d811dfc13a927b22dec",
+  "config": {
+    "run_id": "libero_plus_object_20261015",
+    "suite": "libero_object",
+    "selection_seed": 20261015,
+    "variants_per_task_category": 2,
+    "baseline_initial_states": [
+      0,
+      1
+    ],
+    "n_action_steps": [
+      50,
+      20,
+      10,
+      5
+    ],
+    "episode_length": 280,
+    "image_size": 256,
+    "video_fps": 20,
+    "num_steps_wait": 10,
+    "checkpoint": "lerobot/pi05_libero_finetuned_v044",
+    "checkpoint_revision": "7152f13e34c6c115d808aea0e5d08aca74eac14b",
+    "weight_sha256": "877b3ec1130548b69af7f8aeef3ec9d3fc7738040f0b9beb490857ec970997ae",
+    "libero_plus_commit": "4976dc30028e805ff8094b55501d532c48fec182",
+    "compile_model": false,
+    "prompt_source": "bddl_language_instruction",
+    "categories": [
+      "Background Textures",
+      "Camera Viewpoints",
+      "Language Instructions",
+      "Light Conditions",
+      "Objects Layout",
+      "Robot Initial States",
+      "Sensor Noise"
+    ],
+    "objects": [
+      "alphabet_soup",
+      "bbq_sauce",
+      "butter",
+      "chocolate_pudding",
+      "cream_cheese",
+      "ketchup",
+      "milk",
+      "orange_juice",
+      "salad_dressing",
+      "tomato_sauce"
+    ]
+  },
+  "variants": [
+    {
+      "case_id": "object07_category5_0",
+      "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "object": "orange_juice",
+      "category": "Robot Initial States",
+      "task_name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_370",
+      "classification_id": 634,
+      "difficulty_level": 5,
+      "init_state_index": 0,
+      "seed": 20261715,
+      "instruction": "Pick the orange juice and place it in the basket",
+      "bddl_instruction": "Pick the orange juice and place it in the basket",
+      "bddl_sha256": "6298533e7bcfb83e40779a77fda39216e8cd53f22bf1af6388585dad0abb0b50"
+    },
+    {
+      "case_id": "object07_category5_1",
+      "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+      "object": "orange_juice",
+      "category": "Robot Initial States",
+      "task_name": "pick_up_the_orange_juice_and_place_it_in_the_basket_view_0_0_100_0_0_initstate_280",
+      "classification_id": 625,
+      "difficulty_level": 3,
+      "init_state_index": 0,
+      "seed": 20261716,
+      "instruction": "Pick the orange juice and place it in the basket",
+      "bddl_instruction": "Pick the orange juice and place it in the basket",
+      "bddl_sha256": "6298533e7bcfb83e40779a77fda39216e8cd53f22bf1af6388585dad0abb0b50"
+    }
+  ],
+  "original": {
+    "case_id": "object07_original_0",
+    "base_task": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+    "object": "orange_juice",
+    "category": "Original",
+    "task_name": "pick_up_the_orange_juice_and_place_it_in_the_basket",
+    "init_state_index": 0,
+    "seed": 20261715,
+    "instruction": "Pick the orange juice and place it in the basket",
+    "bddl_sha256": "6298533e7bcfb83e40779a77fda39216e8cd53f22bf1af6388585dad0abb0b50",
+    "difficulty_level": null
+  }
+}

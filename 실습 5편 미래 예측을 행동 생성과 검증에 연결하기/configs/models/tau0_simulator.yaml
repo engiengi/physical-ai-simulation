@@ -1,0 +1,10 @@
+server_url: ws://127.0.0.1:8002
+camera_order: [head, left_wrist, right_wrist]
+image_size: [256, 192]
+action_layout: dual_eef_absolute_xyz_xyzw_gripper_16
+inference:
+  num_inference_steps: 25
+  sample_solver: unipc
+  shift: 5.0
+  guide_scale: 1
+  n_mem: 3

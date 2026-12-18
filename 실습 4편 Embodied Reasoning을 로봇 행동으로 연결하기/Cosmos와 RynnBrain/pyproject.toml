@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "embodied-reasoning-content"
+version = "0.1.0"
+description = "Reproducible Cosmos 3 Edge and RynnBrain 1.1 embodied reasoning experiments"
+requires-python = ">=3.10,<3.13"
+dependencies = [
+  "numpy>=1.26,<3",
+  "opencv-python-headless>=4.10",
+  "Pillow>=10",
+  "PyYAML>=6",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8.3", "ruff>=0.9"]
+download = ["huggingface-hub>=0.30", "uv>=0.8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = ["-p", "no:launch_testing", "-p", "no:launch_ros"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["external", "models", "data", "outputs", ".cache"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/*.py" = ["E402"]

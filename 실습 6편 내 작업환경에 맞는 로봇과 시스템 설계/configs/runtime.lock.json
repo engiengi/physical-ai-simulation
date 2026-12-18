@@ -1,0 +1,10 @@
+{
+  "image_tag": "nvcr.io/nvidia/isaac-sim:6.0.0-dev2",
+  "image_id": "sha256:f68ebe90346d5d42eb1c97f7aff2330028f2c3f52fd0fb7a1ebf1a1dc0f653d2",
+  "architecture": "arm64",
+  "sim_build": "6.0.0-rc.22+release.33481.407f3ea1.gl",
+  "arena_commit": "8b4a3a47fc53de23e8205089d71109a2e2348acd",
+  "arena_lab_commit": "e57379c634b42db5a0fe9f754341be6e2a7c7c43",
+  "arena_groot_commit": "e29d8fc50b0e4745120ae3fb72447986fe638aa6",
+  "notes": "Existing image; no automatic pull or host environment modification. Arena commits are inventory, not evidence of a factory policy run."
+}

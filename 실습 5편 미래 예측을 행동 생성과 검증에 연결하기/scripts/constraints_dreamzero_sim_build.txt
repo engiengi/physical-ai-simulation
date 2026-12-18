@@ -1,0 +1,3 @@
+# flatdict 4.0.1 imports pkg_resources during the source build.
+# Keep build tooling compatible without changing upstream runtime pins.
+setuptools<81

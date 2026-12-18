@@ -1,0 +1,638 @@
+{
+  "study_id": "factory_pi05_adaptation_v2",
+  "created_utc": "2026-10-18T07:49:25.828368+00:00",
+  "source_scene": "outputs/development/sensor_production_07",
+  "scope": "closed 20 cm industrial carton into stationary iw.hub tray; independent policy comparison, not autonomous recovery or full production",
+  "demonstration_conditions": [
+    {
+      "id": "train_00",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.008563,
+        -0.004786,
+        0.039333
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3000
+    },
+    {
+      "id": "train_01",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.008725,
+        3.7e-05,
+        0.006302
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3001
+    },
+    {
+      "id": "train_02",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.009226,
+        -0.004467,
+        -0.062158
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3002
+    },
+    {
+      "id": "train_03",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.005457,
+        0.001212,
+        0.049115
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3003
+    },
+    {
+      "id": "train_04",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.007543,
+        0.000635,
+        0.05917
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3004
+    },
+    {
+      "id": "train_05",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.00625,
+        0.004762,
+        0.055666
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3005
+    },
+    {
+      "id": "train_06",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.009338,
+        0.001418,
+        0.059901
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3006
+    },
+    {
+      "id": "train_07",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.002566,
+        0.005098,
+        0.052599
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3007
+    },
+    {
+      "id": "train_08",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        3.3e-05,
+        0.006088,
+        -0.056499
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3008
+    },
+    {
+      "id": "train_09",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.009733,
+        -0.000237,
+        0.044979
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3009
+    },
+    {
+      "id": "train_10",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.001353,
+        0.003024,
+        0.03998
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3010
+    },
+    {
+      "id": "train_11",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.003013,
+        0.006763,
+        0.009533
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3011
+    },
+    {
+      "id": "train_12",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.011227,
+        0.000763,
+        0.029787
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3012
+    },
+    {
+      "id": "train_13",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.009655,
+        -0.006443,
+        -0.061893
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3013
+    },
+    {
+      "id": "train_14",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.005003,
+        -0.000645,
+        -0.038031
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3014
+    },
+    {
+      "id": "train_15",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.011697,
+        -0.000423,
+        0.00175
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3015
+    },
+    {
+      "id": "train_16",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.008848,
+        -0.001109,
+        -0.042336
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3016
+    },
+    {
+      "id": "train_17",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.005971,
+        0.007159,
+        0.010096
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3017
+    },
+    {
+      "id": "train_18",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.007824,
+        -0.00484,
+        0.067885
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3018
+    },
+    {
+      "id": "train_19",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.008789,
+        -0.006111,
+        -0.013364
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3019
+    },
+    {
+      "id": "train_20",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.007179,
+        0.006312,
+        -0.017604
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3020
+    },
+    {
+      "id": "train_21",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.004884,
+        -0.004736,
+        -0.053793
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3021
+    },
+    {
+      "id": "train_22",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.002136,
+        0.001951,
+        -0.037558
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3022
+    },
+    {
+      "id": "train_23",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.008386,
+        9.6e-05,
+        -0.058813
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3023
+    },
+    {
+      "id": "train_24",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.011148,
+        -0.002256,
+        0.026222
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3024
+    },
+    {
+      "id": "train_25",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.002157,
+        -0.001608,
+        0.059258
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3025
+    },
+    {
+      "id": "train_26",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.002322,
+        -0.000867,
+        0.043283
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3026
+    },
+    {
+      "id": "train_27",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.00584,
+        -0.001918,
+        0.047331
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3027
+    },
+    {
+      "id": "train_28",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.004314,
+        -0.007653,
+        0.057215
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3028
+    },
+    {
+      "id": "train_29",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.010987,
+        0.006479,
+        0.007564
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3029
+    },
+    {
+      "id": "train_30",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.005437,
+        0.007224,
+        0.069175
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3030
+    },
+    {
+      "id": "train_31",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.010917,
+        0.004335,
+        -0.014544
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3031
+    },
+    {
+      "id": "train_32",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.006033,
+        -0.001953,
+        0.044514
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3032
+    },
+    {
+      "id": "train_33",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        0.00702,
+        -0.006291,
+        -0.007517
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3033
+    },
+    {
+      "id": "train_34",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.008283,
+        -0.006355,
+        -0.041633
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3034
+    },
+    {
+      "id": "train_35",
+      "split": "train",
+      "offset_m_yaw_rad": [
+        -0.007975,
+        0.0076,
+        0.0538
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3035
+    },
+    {
+      "id": "validation_00",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        0.007634,
+        0.006202,
+        -0.0632
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3000
+    },
+    {
+      "id": "validation_01",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        0.005195,
+        -0.005356,
+        0.016313
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3001
+    },
+    {
+      "id": "validation_02",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        0.002641,
+        0.001902,
+        -0.030855
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3002
+    },
+    {
+      "id": "validation_03",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        -0.003805,
+        0.0009,
+        0.010804
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 3003
+    },
+    {
+      "id": "validation_04",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        0.005988,
+        -0.007098,
+        -0.045337
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 3004
+    },
+    {
+      "id": "validation_05",
+      "split": "validation",
+      "offset_m_yaw_rad": [
+        0.004381,
+        -0.002935,
+        0.039253
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 3005
+    }
+  ],
+  "test_conditions": [
+    {
+      "id": "test_00",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        -0.01106,
+        0.007953,
+        -0.02504
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 9100
+    },
+    {
+      "id": "test_01",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.006709,
+        0.007824,
+        0.026444
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 9101
+    },
+    {
+      "id": "test_02",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.007907,
+        -0.004648,
+        -0.052343
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 9102
+    },
+    {
+      "id": "test_03",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.005172,
+        0.00242,
+        0.012256
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 9103
+    },
+    {
+      "id": "test_04",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        -0.00344,
+        -0.001679,
+        -0.049013
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 9104
+    },
+    {
+      "id": "test_05",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        -0.005818,
+        -0.002971,
+        -0.007175
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 9105
+    },
+    {
+      "id": "test_06",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        -0.005828,
+        0.000665,
+        0.043993
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 9106
+    },
+    {
+      "id": "test_07",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        -0.00666,
+        0.00363,
+        0.001857
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 9107
+    },
+    {
+      "id": "test_08",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.002927,
+        -0.007124,
+        -0.06528
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 9108
+    },
+    {
+      "id": "test_09",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.001758,
+        -0.006607,
+        0.022515
+      ],
+      "light_scale": 0.85,
+      "policy_seed": 9109
+    },
+    {
+      "id": "test_10",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.002485,
+        0.003813,
+        -0.031873
+      ],
+      "light_scale": 1.0,
+      "policy_seed": 9110
+    },
+    {
+      "id": "test_11",
+      "split": "test",
+      "offset_m_yaw_rad": [
+        0.011409,
+        -0.005901,
+        -0.016842
+      ],
+      "light_scale": 1.15,
+      "policy_seed": 9111
+    }
+  ],
+  "training": {
+    "initialization": "original public LIBERO checkpoint, not previous adaptation",
+    "steps": 600,
+    "batch_size": 4,
+    "learning_rate": 5e-05,
+    "checkpoint_selection": "final fixed 600 updates; no selection based on robot test outcomes",
+    "minimum_accepted_train": 30,
+    "minimum_accepted_validation": 4
+  },
+  "evaluation": {
+    "models": [
+      "public_libero",
+      "factory_10_demo_300_step",
+      "factory_v2_600_step"
+    ],
+    "max_actions": 650,
+    "control_hz": 20,
+    "physics_hz": 200,
+    "camera_mode": "pipelined",
+    "attempts_per_condition": 1,
+    "resets": "explicit initialization between independent episodes only",
+    "success_gate": "same physical tray containment + open/retracted gripper + 0.5 s stability",
+    "no_teacher_at_test": true,
+    "all_trials_reported": true,
+    "metrics": [
+      "completed/12",
+      "paired outcome differences",
+      "success action count",
+      "failure reason",
+      "sim and wall time separately"
+    ],
+    "success_claim": "claim improvement only if paired measured completed count increases; report small-sample uncertainty",
+    "limitations": "v2 changes demonstration distribution and training steps together; cannot isolate data-count effect alone"
+  }
+}

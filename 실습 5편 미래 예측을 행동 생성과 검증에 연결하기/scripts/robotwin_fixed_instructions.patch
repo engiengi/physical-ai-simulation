@@ -1,0 +1,11 @@
+diff --git a/envs/_base_task.py b/envs/_base_task.py
+--- a/envs/_base_task.py
++++ b/envs/_base_task.py
+@@ -58,0 +59 @@
++        self._lab_scene_seed = int(kwags.get("seed", 0))
+@@ -564,0 +566,5 @@
++        fixed_path = os.environ.get("ROBOTWIN_FIXED_INSTRUCTIONS")
++        if fixed_path:
++            with open(fixed_path, encoding="utf-8") as f:
++                fixed = json.load(f)
++            instruction = fixed["tasks"][self.task_name][str(self._lab_scene_seed)]["instruction"]

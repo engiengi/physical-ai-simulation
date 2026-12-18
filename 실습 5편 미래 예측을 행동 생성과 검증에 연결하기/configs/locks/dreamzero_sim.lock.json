@@ -1,0 +1,25 @@
+{
+  "checked_on": "2026-12-15",
+  "sim_evals": {
+    "url": "https://github.com/arhanjain/sim-evals.git",
+    "commit": "3a6b0e8177f696947f49c082728f10ef5133ede1",
+    "isaaclab": "2.2.0",
+    "isaacsim": "5.1.0.0",
+    "torch": "2.7.0+cu126",
+    "warp-lang": "1.8.1"
+  },
+  "assets": {
+    "repo_id": "owhan/DROID-sim-environments",
+    "revision": "5b815672a9a2e3ae596ae845188ae4be5c5d2f34",
+    "repo_type": "dataset"
+  },
+  "scenes": {
+    "1": "put the cube in the bowl",
+    "2": "pick up the can and put it in the mug",
+    "3": "put the banana in the bin"
+  },
+  "episode_seconds": 30,
+  "control_hz": 15,
+  "executed_prefix_steps": 8,
+  "official_automatic_task_success": false
+}

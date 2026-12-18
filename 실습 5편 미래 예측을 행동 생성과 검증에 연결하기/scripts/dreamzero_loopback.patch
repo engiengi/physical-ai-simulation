@@ -1,0 +1,21 @@
+diff --git a/socket_test_optimized_AR.py b/socket_test_optimized_AR.py
+--- a/socket_test_optimized_AR.py
++++ b/socket_test_optimized_AR.py
+@@ -812,7 +812,7 @@
+         roboarena_server = RoboarenaServer(
+             policy=wrapper_policy,
+             server_config=server_config,
+-            host="0.0.0.0",
++            host="127.0.0.1",
+             port=args.port,
+         )
+         roboarena_server.serve_forever()
+@@ -822,7 +822,7 @@
+         server = WebsocketPolicyServer(
+             policy=policy,
+-            host="0.0.0.0",
++            host="127.0.0.1",
+             port=args.port,
+             metadata=policy_metadata,
+             output_dir=output_dir,
+             signal_group=signal_group,

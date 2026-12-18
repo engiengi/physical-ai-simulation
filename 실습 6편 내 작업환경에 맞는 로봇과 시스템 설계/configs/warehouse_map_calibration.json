@@ -1,0 +1,26 @@
+{
+  "method": "Robust rigid perimeter registration: recorded SLAM occupied cells to surveyed static USD occupancy",
+  "map_to_world_translation_m": [
+    -0.05481530751792777,
+    0.1229644663342823
+  ],
+  "map_to_world_yaw_rad": -0.016987552402421908,
+  "equation": "world_xy = R(yaw) @ map_xy + translation; map_xy = R(yaw).T @ (world_xy - translation)",
+  "calibration_points": 4712,
+  "residual_before_median_p90_m": [
+    0.14016069041005824,
+    0.4098388670254508
+  ],
+  "residual_after_median_p90_m": [
+    0.10535797792401597,
+    0.29618881981114287
+  ],
+  "independent_holdout_validation": false,
+  "navigation_validation": "Must be evaluated in a new physical run",
+  "uses_robot_endpoint_or_trajectory": false,
+  "original_grid_modified": false,
+  "reference_image": "maps/factory_v2.png",
+  "reference_sha256": "488cb15c87969fcd42f7713c8bc461c2f2c69a5bf1c203055758c5d3e068aa17",
+  "slam_image": "outputs/development/warehouse_survey_02/survey/warehouse_slam.png",
+  "slam_image_sha256": "b309b44fc63e20d9590693f494a17fa06b8db6fe59d86caa074e0045d2c6aad6"
+}

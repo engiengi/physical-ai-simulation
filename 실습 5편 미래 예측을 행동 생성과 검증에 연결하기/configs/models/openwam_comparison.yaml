@@ -1,0 +1,27 @@
+# These official attention-mask study checkpoints are RoboTwin, NOT LIBERO.
+# Replace paths, server URLs and client state/camera config to match your deployment.
+modes:
+  action_sees_video:
+    checkpoint: checkpoints/robotwin_dual_system_joint_self_attention
+    benchmark: robotwin
+    client_config: configs/models/openwam_robotwin.yaml
+    server_url: ws://127.0.0.1:8848
+    artifact_root: outputs/server_openwam/action_sees_video
+  video_sees_action:
+    checkpoint: checkpoints/robotwin_dual_system_joint_self_attention_video_sees_action
+    benchmark: robotwin
+    client_config: configs/models/openwam_robotwin.yaml
+    server_url: ws://127.0.0.1:8849
+    artifact_root: outputs/server_openwam/video_sees_action
+  mutual:
+    checkpoint: checkpoints/robotwin_dual_system_joint_self_attention_mutual
+    benchmark: robotwin
+    client_config: configs/models/openwam_robotwin.yaml
+    server_url: ws://127.0.0.1:8850
+    artifact_root: outputs/server_openwam/mutual
+  isolated:
+    checkpoint: checkpoints/robotwin_dual_system_joint_self_attention_isolated
+    benchmark: robotwin
+    client_config: configs/models/openwam_robotwin.yaml
+    server_url: ws://127.0.0.1:8851
+    artifact_root: outputs/server_openwam/isolated

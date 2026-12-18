@@ -1,0 +1,53 @@
+{
+  "purpose": "V6 prospective supply-focused single-candidate comparison. Novel seeds, slightly varied initial positions. Upright is descriptive, not a selection gate. No teacher or retry.",
+  "trials": [
+    {
+      "seed": 41000,
+      "robot_xy_offset_m": [
+        -0.00595,
+        -0.0068
+      ],
+      "robot_yaw_offset_rad": 0.007649999999999999
+    },
+    {
+      "seed": 41001,
+      "robot_xy_offset_m": [
+        0.0051,
+        -0.00765
+      ],
+      "robot_yaw_offset_rad": -0.007649999999999999
+    },
+    {
+      "seed": 41002,
+      "robot_xy_offset_m": [
+        -0.00255,
+        0.0068
+      ],
+      "robot_yaw_offset_rad": 0.0034
+    },
+    {
+      "seed": 41003,
+      "robot_xy_offset_m": [
+        0.0068,
+        0.00255
+      ],
+      "robot_yaw_offset_rad": -0.0034
+    },
+    {
+      "seed": 41004,
+      "robot_xy_offset_m": [
+        0.00255,
+        -0.0017
+      ],
+      "robot_yaw_offset_rad": 0.0017
+    },
+    {
+      "seed": 41005,
+      "robot_xy_offset_m": [
+        -0.0068,
+        0.0051
+      ],
+      "robot_yaw_offset_rad": -0.00255
+    }
+  ]
+}

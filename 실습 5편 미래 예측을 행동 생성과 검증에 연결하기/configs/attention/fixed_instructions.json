@@ -1,0 +1,27 @@
+{
+  "tasks": {
+    "adjust_bottle": {
+      "100001": {
+        "instruction": "Lift the brown bottle from the table using the right arm.",
+        "actual_wrapped_prompt": "A video recorded from a robot's point of view executing the following instruction: Lift the brown bottle from the table using the right arm."
+      },
+      "100002": {
+        "instruction": "Lift the green plastic bottle with ridged bottom from the table using the left arm.",
+        "actual_wrapped_prompt": "A video recorded from a robot's point of view executing the following instruction: Lift the green plastic bottle with ridged bottom from the table using the left arm."
+      },
+      "100005": {
+        "instruction": "Use the left arm to grab the green plastic bottle with ridged bottom upright",
+        "actual_wrapped_prompt": "A video recorded from a robot's point of view executing the following instruction: Use the left arm to grab the green plastic bottle with ridged bottom upright"
+      },
+      "100006": {
+        "instruction": "Grab the plastic soda bottle from the table with the right arm",
+        "actual_wrapped_prompt": "A video recorded from a robot's point of view executing the following instruction: Grab the plastic soda bottle from the table with the right arm"
+      },
+      "100008": {
+        "instruction": "Pick up the green bottle with white label using the correct arm",
+        "actual_wrapped_prompt": "A video recorded from a robot's point of view executing the following instruction: Pick up the green bottle with white label using the correct arm"
+      }
+    }
+  },
+  "purpose": "Only freeze language; do not alter physics or success conditions"
+}

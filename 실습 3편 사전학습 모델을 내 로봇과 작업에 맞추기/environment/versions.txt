@@ -1,0 +1,8 @@
+# Source pins verified 2026-07-30
+python=3.12
+lerobot=0.6.0
+lerobot_git_commit=30da8e687a6dfc617fcd94afc367ac7071c376ce
+libero_plus_git_commit=4976dc30028e805ff8094b55501d532c48fec182
+checkpoint=lerobot/pi05_libero_finetuned_v044
+robosuite=1.4.1
+

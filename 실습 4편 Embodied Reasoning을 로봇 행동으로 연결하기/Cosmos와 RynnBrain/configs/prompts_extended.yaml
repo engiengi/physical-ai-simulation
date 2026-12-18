@@ -1,0 +1,20 @@
+schema_version: 1
+profile: extended
+
+cosmos:
+  physical_plausibility: |-
+    Task instruction: {instruction}
+    Assess whether the observed motion and contacts in the full video are physically plausible.
+
+    Scene constraints from the official example:
+    - The green rectangular object is a rising occluding wall and is part of the experiment setup.
+      Do not identify it as a cube and do not judge the wall's upward motion for plausibility.
+    - Track the two metallic spheres separately across the full temporal sequence.
+    - A contact hidden behind the wall is not directly observed. Do not claim a visible collision;
+      explain whether the before/after trajectories are consistent with a hidden interaction.
+
+    Return one valid JSON object with exactly these keys:
+    verdict, observations, object_tracks, physical_explanation, violations, risks, uncertainties.
+    The verdict must be either "possible" or "impossible".
+
+rynnbrain: {}

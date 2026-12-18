@@ -1,0 +1,21 @@
+# Inference only; CUDA Torch 2.10/cu130 is inherited READ-ONLY from the proven
+# Spark runtime through setup/spark_runtime.py. Do not install upstream's cu126
+# training/robot-control dependency freeze on GB10.
+transformers==4.57.6
+diffusers==0.35.2
+accelerate==1.12.0
+einops
+omegaconf
+imageio
+imageio-ffmpeg
+opencv-python-headless
+scipy
+ftfy
+sentencepiece
+websockets==14.1
+msgpack
+pyyaml
+matplotlib
+safetensors
+h5py
+pyarrow

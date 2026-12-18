@@ -1,0 +1,506 @@
+diff --git a/docker/run_docker.sh b/docker/run_docker.sh
+index 8b3702c..b3f762a 100755
+--- a/docker/run_docker.sh
++++ b/docker/run_docker.sh
+@@ -18,8 +18,9 @@ INSTALL_GROOT="false"
+ # Whether to forcefully rebuild the docker image
+ # (it takes a while to re-build, but for testing is not really necessary)
+ FORCE_REBUILD=false
++BACKGROUND=false
+
+-while getopts ":d:m:e:hn:rn:Rn:vn:gn:" OPTION; do
++while getopts ":d:m:e:hbn:rRvg" OPTION; do
+     case $OPTION in
+
+         d)
+@@ -34,6 +35,9 @@ while getopts ":d:m:e:hn:rn:Rn:vn:gn:" OPTION; do
+         n)
+             DOCKER_IMAGE_NAME=${OPTARG}
+             ;;
++        b)
++            BACKGROUND=true
++            ;;
+         r)
+             FORCE_REBUILD=true
+             ;;
+@@ -57,6 +61,7 @@ while getopts ":d:m:e:hn:rn:Rn:vn:gn:" OPTION; do
+             echo "$script_name [options]"
+             echo ""
+             echo "Options:"
++            echo "-b (Run the container in the background; starts 'sleep infinity' when no command is supplied.)"
+             echo "  -v (Verbose output)"
+             echo "  -d <datasets directory> (Path to datasets on the host. Default is \"$DATASETS_HOST_MOUNT_DIRECTORY\".)"
+             echo "  -m <models directory> (Path to models on the host. Default is \"$MODELS_HOST_MOUNT_DIRECTORY\".)"
+@@ -115,16 +120,28 @@ add_volume_if_it_exists() {
+
+ # If container is running, attach to it, otherwise start
+ if [ "$( docker container inspect -f '{{.State.Running}}' $DOCKER_IMAGE_NAME'-'$DOCKER_VERSION_TAG 2>/dev/null)" = "true" ]; then
+-  echo "Container already running. Attaching."
+-  docker exec -it $DOCKER_IMAGE_NAME-$DOCKER_VERSION_TAG su $(id -un)
++  if [ "$BACKGROUND" = true ]; then
++    echo "Container already running."
++  else
++    echo "Container already running. Attaching."
++    docker exec -it $DOCKER_IMAGE_NAME-$DOCKER_VERSION_TAG su $(id -un)
++  fi
+ else
++    # Recent NVIDIA Container Toolkit installations can expose GPUs through
++    # --gpus without registering the legacy "nvidia" Docker runtime.  Add the
++    # explicit runtime only on hosts where Docker reports it as available.
++    NVIDIA_RUNTIME_ARGS=()
++    if docker info --format '{{json .Runtimes}}' 2>/dev/null | grep -q '"nvidia"'; then
++        NVIDIA_RUNTIME_ARGS=("--runtime=nvidia")
++    fi
++
+     DOCKER_RUN_ARGS=("--name" "$DOCKER_IMAGE_NAME-$DOCKER_VERSION_TAG"
+                     "--privileged"
+                     "--ulimit" "memlock=-1"
+                     "--ulimit" "stack=-1"
+                     "--ipc=host"
+                     "--net=host"
+-                    "--runtime=nvidia"
++                    "${NVIDIA_RUNTIME_ARGS[@]}"
+                     "--gpus=all"
+                     "-v" ".:${WORKDIR}"
+                     $(add_volume_if_it_exists $DATASETS_HOST_MOUNT_DIRECTORY /datasets)
+@@ -174,8 +191,21 @@ else
+     if [ "$INSTALL_GROOT" = "true" ]; then
+         DOCKER_RUN_ARGS+=("-v" "./submodules/Isaac-GR00T:${WORKDIR}/submodules/Isaac-GR00T")
+     fi
+-    # Allow X11 connections
+-    xhost +local:docker > /dev/null
++    # Allow X11 connections on desktop hosts. Cloud/headless hosts commonly do
++    # not install xhost; WebRTC livestreaming does not require it.
++    if [ -n "${DISPLAY:-}" ] && command -v xhost > /dev/null 2>&1; then
++        xhost +local:docker > /dev/null 2>&1 || true
++    fi
+
+-    docker run "${DOCKER_RUN_ARGS[@]}" --interactive --rm --tty ${DOCKER_IMAGE_NAME}:${DOCKER_VERSION_TAG} "${@}"
++    if [ "$BACKGROUND" = true ]; then
++        DOCKER_RUN_ARGS+=("--detach")
++        if [ "$#" -eq 0 ]; then
++            # entrypoint.sh forwards only its first argument to `bash -ic`;
++            # pass the command as one string so `sleep` receives its operand.
++            set -- "sleep infinity"
++        fi
++    else
++        DOCKER_RUN_ARGS+=("--interactive" "--tty")
++    fi
++    docker run "${DOCKER_RUN_ARGS[@]}" --rm "${DOCKER_IMAGE_NAME}:${DOCKER_VERSION_TAG}" "${@}"
+ fi
+diff --git a/docker/setup/install_cuda.sh b/docker/setup/install_cuda.sh
+index 119dcb0..9a843f5 100755
+--- a/docker/setup/install_cuda.sh
++++ b/docker/setup/install_cuda.sh
+@@ -6,6 +6,14 @@ set -euo pipefail
+
+ echo "Installing CUDA 12.8 for GR00T dependencies"
+
++# DGX Spark/GB10 is aarch64 and uses the CUDA 13 runtime bundled with the
++# platform-specific PyTorch wheel installed by IsaacLab.  The CUDA 12.8 apt
++# repository below is x86_64-only and cannot be installed on Spark.
++if [[ "$(uname -m)" == "aarch64" ]]; then
++  echo "Detected aarch64; keeping the CUDA 13/PyTorch toolchain from the Isaac Sim image."
++  exit 0
++fi
++
+ # Source OS release information
+ . /etc/os-release
+
+diff --git a/docker/setup/install_gr00t_deps.sh b/docker/setup/install_gr00t_deps.sh
+index d8fa720..5d677a3 100755
+--- a/docker/setup/install_gr00t_deps.sh
++++ b/docker/setup/install_gr00t_deps.sh
+@@ -31,7 +31,11 @@ echo "WORKDIR=$WORKDIR"
+ export CUDA_HOME=${CUDA_HOME:-/usr/local/cuda}
+ export PATH=${CUDA_HOME}/bin:${PATH}
+ export LD_LIBRARY_PATH=${CUDA_HOME}/lib64:${LD_LIBRARY_PATH:-}
+-export TORCH_CUDA_ARCH_LIST=8.0+PTX
++if [[ "$(uname -m)" == "aarch64" ]]; then
++  export TORCH_CUDA_ARCH_LIST=12.1
++else
++  export TORCH_CUDA_ARCH_LIST=8.0+PTX
++fi
+ echo "[ISAACSIM] CUDA_HOME=$CUDA_HOME"
+ echo "[ISAACSIM] PATH=$PATH"
+ echo "[ISAACSIM] LD_LIBRARY_PATH=$LD_LIBRARY_PATH"
+@@ -57,7 +61,12 @@ echo "Installing flash-attn 2.7.4.post1..." && \
+
+ # if python_cmd is /isaac-sim/python.sh, then use the following command to install flash-attn
+ if [ "$PYTHON_CMD" == "/isaac-sim/python.sh" ]; then
+-  $PYTHON_CMD -m pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.10-cp312-cp312-linux_x86_64.whl
++  if [[ "$(uname -m)" == "aarch64" ]]; then
++    # DGX Spark: CUDA 13, PyTorch 2.10, Python 3.12, sm_121.
++    $PYTHON_CMD -m pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.8.3%2Bcu130torch2.10-cp312-cp312-manylinux_2_34_aarch64.whl
++  else
++    $PYTHON_CMD -m pip install https://github.com/mjun0812/flash-attention-prebuild-wheels/releases/download/v0.7.16/flash_attn-2.7.4%2Bcu128torch2.10-cp312-cp312-linux_x86_64.whl
++  fi
+ # Sever is using python 3.10 with torch 2.4
+ else
+   $PYTHON_CMD -m pip install --no-build-isolation --use-pep517 flash-attn==2.7.4.post1
+@@ -77,9 +86,14 @@ $PYTHON_CMD -m pip install --no-build-isolation --use-pep517 \
+
+ # Step 1: --no-deps ONLY for packages that depend on torch (would otherwise pull a second torch).
+ echo "Installing torch-dependent packages (--no-deps to keep Isaac Sim's torch)..."
++TORCHCODEC_VERSION=0.10.0
++if [[ "$(uname -m)" == "aarch64" ]]; then
++  # 0.10.0 has no aarch64 wheel; 0.11.0 is the first compatible published
++  # build available for the Python 3.12 / PyTorch 2.10 Spark environment.
++  TORCHCODEC_VERSION=0.11.0
++fi
+ $PYTHON_CMD -m pip install --target "$GROOT_DEPS_DIR" --no-deps --no-build-isolation \
+-    decord==0.6.0 \
+-    torchcodec==0.10.0 \
++    "torchcodec==${TORCHCODEC_VERSION}" \
+     timm==1.0.14 \
+     kornia==0.7.4 \
+     accelerate==1.2.1 \
+@@ -87,12 +101,26 @@ $PYTHON_CMD -m pip install --target "$GROOT_DEPS_DIR" --no-deps --no-build-isola
+     diffusers==0.35.1 \
+     tianshou==0.5.1
+
++# decord does not publish an aarch64 wheel. It is not used by the closed-loop
++# policy path, which consumes in-memory camera observations.
++if [[ "$(uname -m)" != "aarch64" ]]; then
++$PYTHON_CMD -m pip install --target "$GROOT_DEPS_DIR" --no-deps --no-build-isolation \
++    decord==0.6.0
++fi
++
+ # Step 2: Install deepspeed with deps, then remove the torch it pulls in.
+-echo "Installing deepspeed (with deps, then removing duplicate torch)..."
+-$PYTHON_CMD -m pip install --target "$GROOT_DEPS_DIR" --no-build-isolation \
+-    deepspeed==0.17.6 && \
+-rm -rf "$GROOT_DEPS_DIR/torch" "$GROOT_DEPS_DIR/torch-"*.dist-info \
+-       "$GROOT_DEPS_DIR/functorch" "$GROOT_DEPS_DIR/torchgen"
++if [[ "$(uname -m)" == "aarch64" ]]; then
++  # DeepSpeed is used for training, not closed-loop checkpoint inference. On
++  # Spark its unconstrained dependency resolver downloads a second ~GB-scale
++  # PyTorch/CUDA stack that is immediately deleted below, so omit it here.
++  echo "Skipping DeepSpeed in the DGX Spark inference image."
++else
++  echo "Installing deepspeed (with deps, then removing duplicate torch)..."
++  $PYTHON_CMD -m pip install --target "$GROOT_DEPS_DIR" --no-build-isolation \
++      deepspeed==0.17.6 && \
++  rm -rf "$GROOT_DEPS_DIR/torch" "$GROOT_DEPS_DIR/torch-"*.dist-info \
++         "$GROOT_DEPS_DIR/functorch" "$GROOT_DEPS_DIR/torchgen"
++fi
+
+ # Step 3: Everything else — let pip resolve transitive deps normally.
+ echo "Installing remaining GR00T dependencies (with deps)..."
+diff --git a/isaaclab_arena/embodiments/g1/g1.py b/isaaclab_arena/embodiments/g1/g1.py
+index 27a1389..651d13b 100644
+--- a/isaaclab_arena/embodiments/g1/g1.py
++++ b/isaaclab_arena/embodiments/g1/g1.py
+@@ -4,6 +4,7 @@
+ # SPDX-License-Identifier: Apache-2.0
+
+ import math
++import os
+ import torch
+ from collections.abc import Sequence
+ from dataclasses import MISSING
+@@ -41,6 +42,17 @@ from isaaclab_arena_g1.g1_env.mdp.actions.g1_decoupled_wbc_pink_action_cfg impor
+ _G1_WAIST_JOINT_NAMES = ("waist_yaw_joint", "waist_roll_joint", "waist_pitch_joint")
+
+
++def _camera_tuple_from_env(name: str, default: tuple[float, ...]) -> tuple[float, ...]:
++    """Read a space/comma-separated camera tuple for inexpensive cloud previews."""
++    raw = os.environ.get(name)
++    if raw is None:
++        return default
++    values = tuple(float(value) for value in raw.replace(",", " ").split())
++    if len(values) != len(default):
++        raise ValueError(f"{name} requires {len(default)} values, got {len(values)}: {raw!r}")
++    return values
++
++
+ class G1EmbodimentBase(EmbodimentBase):
+     """Embodiment for the G1 robot."""
+
+@@ -509,6 +521,7 @@ class G1CameraCfg:
+     """Configuration for cameras."""
+
+     robot_head_cam: CameraCfg | TiledCameraCfg = MISSING
++    third_person_cam: CameraCfg | TiledCameraCfg | None = None
+
+     def __post_init__(self):
+         # Get configuration from private attributes set by embodiment constructor
+@@ -538,6 +551,30 @@ class G1CameraCfg:
+
+         self.robot_head_cam = CameraClass(offset=offset, **common_kwargs)
+
++        if os.environ.get("ARENA_G1_THIRD_PERSON_CAMERA") == "1":
++            # Fixed wide shot in each environment frame. The pose looks down the
++            # open destination-side aisle toward the G1 path; the other tested
++            # corners are occluded by the central workbench and shelves.
++            self.third_person_cam = CameraClass(
++                prim_path="{ENV_REGEX_NS}/ThirdPersonCamera",
++                update_period=0.0,
++                height=720,
++                width=1280,
++                data_types=["rgb"],
++                spawn=sim_utils.PinholeCameraCfg(
++                    focal_length=float(os.environ.get("ARENA_G1_THIRD_PERSON_FOCAL", "18.0")),
++                    clipping_range=(0.1, 20.0),
++                ),
++                offset=OffsetClass(
++                    pos=_camera_tuple_from_env("ARENA_G1_THIRD_PERSON_POS", (0.0, -5.0, 2.0)),
++                    rot=_camera_tuple_from_env(
++                        "ARENA_G1_THIRD_PERSON_ROT",
++                        (0.60035724, 0.0, 0.0, 0.79973194),
++                    ),
++                    convention="opengl",
++                ),
++            )
++
+
+ @configclass
+ class G1WBCJointObservationsCfg:
+diff --git a/isaaclab_arena/evaluation/policy_runner.py b/isaaclab_arena/evaluation/policy_runner.py
+index 84b0c96..875dcd2 100644
+--- a/isaaclab_arena/evaluation/policy_runner.py
++++ b/isaaclab_arena/evaluation/policy_runner.py
+@@ -4,7 +4,12 @@
+ # SPDX-License-Identifier: Apache-2.0
+
+ import argparse
++import json
+ import os
++import shutil
++
++import gymnasium as gym
++import numpy as np
+ import torch
+ import tqdm
+ from gymnasium.wrappers import RecordVideo
+@@ -24,6 +29,64 @@ if TYPE_CHECKING:
+     from isaaclab_arena.policy.policy_base import PolicyBase
+
+
++class CameraObservationVideoWrapper(gym.Wrapper):
++    """Render one RGB camera observation for Gym's RecordVideo wrapper."""
++
++    def __init__(self, env, camera_obs_key: str):
++        super().__init__(env)
++        self.camera_obs_key = camera_obs_key
++
++    def render(self) -> np.ndarray:
++        camera_obs = self.unwrapped.obs_buf["camera_obs"][self.camera_obs_key][0]
++        if isinstance(camera_obs, torch.Tensor):
++            camera_obs = camera_obs.detach().cpu().numpy()
++        if np.issubdtype(camera_obs.dtype, np.floating):
++            if camera_obs.size and camera_obs.max() <= 1.0:
++                camera_obs = camera_obs * 255.0
++            camera_obs = np.clip(camera_obs, 0, 255)
++        return np.ascontiguousarray(camera_obs[..., :3].astype(np.uint8))
++
++
++class AutoResetRecordVideo(RecordVideo):
++    """Record separate files when an Isaac Lab vector environment auto-resets.
++
++    Isaac Lab resets completed environments inside ``step`` rather than calling
++    the outer Gymnasium wrapper's ``reset`` method.  The stock ``RecordVideo``
++    therefore keeps recording across episode boundaries.  This adapter closes
++    the current file on a termination/truncation signal and starts the next one
++    from the reset observation returned by that same step.
++    """
++
++    def __init__(self, *args, max_episodes: int, **kwargs):
++        super().__init__(*args, **kwargs)
++        self.max_episodes = max_episodes
++
++    def step(self, action):
++        obs, rew, terminated, truncated, info = self.env.step(action)
++        self.step_id += 1
++
++        if self.step_trigger and self.step_trigger(self.step_id):
++            self.start_recording(f"{self.name_prefix}-step-{self.step_id}")
++        if self.recording:
++            self._capture_frame()
++
++        done = bool(np.asarray(terminated).any() or np.asarray(truncated).any())
++        if done and self.recording and self.video_length == float("inf"):
++            # Isaac Lab has already auto-reset at this point.  Move the reset
++            # frame from the completed episode to the beginning of the next.
++            reset_frame = self.recorded_frames.pop() if self.recorded_frames else None
++            self.stop_recording()
++            self.episode_id += 1
++            if self.episode_id < self.max_episodes and self.episode_trigger(self.episode_id):
++                self.start_recording(f"{self.name_prefix}-episode-{self.episode_id}")
++                if reset_frame is not None:
++                    self.recorded_frames.append(reset_frame)
++        elif self.recording and len(self.recorded_frames) > self.video_length:
++            self.stop_recording()
++
++        return obs, rew, terminated, truncated, info
++
++
+ def get_policy_cls(policy_type: str) -> type["PolicyBase"]:
+     """Get the policy class for the given policy type name.
+
+@@ -172,6 +235,13 @@ def main():
+         args_parser = get_isaaclab_arena_environments_cli_parser(args_parser)
+         args_parser = policy_cls.add_args_to_parser(args_parser)
+         args_cli = args_parser.parse_args()
++        if (args_cli.viewer_eye is None) != (args_cli.viewer_lookat is None):
++            raise ValueError("--viewer-eye and --viewer-lookat must be supplied together")
++        if args_cli.third_person_camera:
++            # The G1 camera config is created by the builder below. Keep the extra
++            # 720p sensor opt-in so ordinary training and Mimic generation do not
++            # pay its render or storage cost.
++            os.environ["ARENA_G1_THIRD_PERSON_CAMERA"] = "1"
+         # Re-apply per-rank device after parse preventing device got overwritten by the default value
+         if is_distributed(args_cli):
+             args_cli.distributed = True
+@@ -181,6 +251,12 @@ def main():
+         arena_builder = get_arena_builder_from_cli(args_cli)
+         render_mode = "rgb_array" if args_cli.video else None
+         env, cfg = arena_builder.make_registered_and_return_cfg(render_mode=render_mode)
++        if args_cli.viewer_eye is not None:
++            env.unwrapped.sim.set_camera_view(args_cli.viewer_eye, args_cli.viewer_lookat)
++            print(
++                f"[Rank {local_rank}/{world_size}] Viewer camera: eye={args_cli.viewer_eye}, "
++                f"lookat={args_cli.viewer_lookat}"
++            )
+
+         # Per-rank seed when distributed so each process has a different seed
+         seed = args_cli.seed
+@@ -218,21 +294,53 @@ def main():
+                 # When num_episodes is set, capture exactly one episode's worth of frames.
+                 # max_episode_length is in environment steps, which matches our rollout cadence.
+                 video_length = num_episodes * env.unwrapped.max_episode_length
+-            env = RecordVideo(
+-                env,
+-                video_folder=args_cli.video_dir,
+-                step_trigger=lambda step: step == 0,
+-                video_length=video_length,
+-                disable_logger=True,
+-            )
+-            print(f"[Rank {local_rank}/{world_size}] Recording {video_length}-step video to: {args_cli.video_dir}")
++            video_env = env
++            if args_cli.video_camera_obs_key is not None:
++                video_env = CameraObservationVideoWrapper(env, args_cli.video_camera_obs_key)
++                print(f"[Rank {local_rank}/{world_size}] Recording camera observation: {args_cli.video_camera_obs_key}")
++            if args_cli.video_each_episode:
++                if env.unwrapped.num_envs != 1:
++                    raise ValueError("--video-each-episode currently requires --num-envs 1")
++                env = AutoResetRecordVideo(
++                    video_env,
++                    video_folder=args_cli.video_dir,
++                    episode_trigger=lambda episode_id: True,
++                    video_length=0,
++                    max_episodes=num_episodes,
++                    disable_logger=True,
++                )
++                print(f"[Rank {local_rank}/{world_size}] Recording one video per episode to: {args_cli.video_dir}")
++            else:
++                env = RecordVideo(
++                    video_env,
++                    video_folder=args_cli.video_dir,
++                    step_trigger=lambda step: step == 0,
++                    video_length=video_length,
++                    disable_logger=True,
++                )
++                print(f"[Rank {local_rank}/{world_size}] Recording {video_length}-step video to: {args_cli.video_dir}")
+
+         steps_str = f"{num_steps} steps" if num_steps is not None else f"{num_episodes} episodes"
+         print(f"[Rank {local_rank}/{world_size}] Starting rollout ({steps_str})")
+         metrics = rollout_policy(env, policy, num_steps, num_episodes, args_cli.language_instruction)
+
+         if metrics is not None:
+-            print(f"[Rank {local_rank}/{world_size}] Metrics: {metrics_to_plain_python_types(metrics)}")
++            plain_metrics = metrics_to_plain_python_types(metrics)
++            print(f"[Rank {local_rank}/{world_size}] Metrics: {plain_metrics}")
++            if args_cli.metrics_json is not None:
++                metrics_dir = os.path.dirname(os.path.abspath(args_cli.metrics_json))
++                os.makedirs(metrics_dir, exist_ok=True)
++                with open(args_cli.metrics_json, "w", encoding="utf-8") as metrics_file:
++                    json.dump(plain_metrics, metrics_file, indent=2, ensure_ascii=False)
++                print(f"[Rank {local_rank}/{world_size}] Metrics JSON: {args_cli.metrics_json}")
++            if args_cli.metrics_dataset is not None:
++                from isaaclab_arena.metrics.metrics import get_metric_recorder_dataset_path
++
++                source_dataset = get_metric_recorder_dataset_path(env.unwrapped)
++                dataset_dir = os.path.dirname(os.path.abspath(args_cli.metrics_dataset))
++                os.makedirs(dataset_dir, exist_ok=True)
++                shutil.copy2(source_dataset, args_cli.metrics_dataset)
++                print(f"[Rank {local_rank}/{world_size}] Metrics dataset: {args_cli.metrics_dataset}")
+
+         # NOTE(huikang, 2025-12-30)Explicitly clean up the remote policy client / server.
+         # Do NOT rely on a __del__ destructor in policy for this, since destructors are
+diff --git a/isaaclab_arena/evaluation/policy_runner_cli.py b/isaaclab_arena/evaluation/policy_runner_cli.py
+index 9676a39..015a9f6 100644
+--- a/isaaclab_arena/evaluation/policy_runner_cli.py
++++ b/isaaclab_arena/evaluation/policy_runner_cli.py
+@@ -45,3 +45,59 @@ def add_policy_runner_arguments(parser: argparse.ArgumentParser) -> None:
+         default="/eval/videos",
+         help="Output directory for the recorded video. Created if missing. Used only with --video.",
+     )
++    parser.add_argument(
++        "--video_camera_obs_key",
++        "--video-camera-obs-key",
++        type=str,
++        default=None,
++        help=(
++            "Optional camera observation key to record instead of the viewport, for example "
++            "'robot_head_cam_rgb'. Useful for headless runs where the viewport can be black."
++        ),
++    )
++    parser.add_argument(
++        "--video_each_episode",
++        "--video-each-episode",
++        action="store_true",
++        default=False,
++        help="Write a separate MP4 for every episode. Intended for single-environment manuscript capture runs.",
++    )
++    parser.add_argument(
++        "--metrics_json",
++        "--metrics-json",
++        type=str,
++        default=None,
++        help="Optional path for the final aggregate metrics JSON file.",
++    )
++    parser.add_argument(
++        "--metrics_dataset",
++        "--metrics-dataset",
++        type=str,
++        default=None,
++        help="Optional path to retain the per-episode recorder HDF5 used to compute metrics.",
++    )
++    parser.add_argument(
++        "--third_person_camera",
++        "--third-person-camera",
++        action="store_true",
++        default=False,
++        help="Enable the opt-in G1 fixed 1280x720 third-person camera.",
++    )
++    parser.add_argument(
++        "--viewer_eye",
++        "--viewer-eye",
++        type=float,
++        nargs=3,
++        default=None,
++        metavar=("X", "Y", "Z"),
++        help="Optional Kit viewport camera position in environment coordinates.",
++    )
++    parser.add_argument(
++        "--viewer_lookat",
++        "--viewer-lookat",
++        type=float,
++        nargs=3,
++        default=None,
++        metavar=("X", "Y", "Z"),
++        help="Optional Kit viewport look-at point; must be used with --viewer-eye.",
++    )
+diff --git a/isaaclab_arena_gr00t/policy/gr00t_closedloop_policy.py b/isaaclab_arena_gr00t/policy/gr00t_closedloop_policy.py
+index 8186ff7..0e6ca4b 100644
+--- a/isaaclab_arena_gr00t/policy/gr00t_closedloop_policy.py
++++ b/isaaclab_arena_gr00t/policy/gr00t_closedloop_policy.py
+@@ -76,6 +76,7 @@ class Gr00tClosedloopPolicy(PolicyBase):
+         self.policy_config: Gr00tClosedloopPolicyConfig = create_config_from_yaml(
+             config.policy_config_yaml_path, Gr00tClosedloopPolicyConfig
+         )
++        apply_eagle_config_compat()
+         self.policy: Gr00tPolicy = load_gr00t_policy_from_config(self.policy_config)
+
+         # Basic attributes

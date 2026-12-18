@@ -1,0 +1,64 @@
+schema_version: 1
+notes:
+  cosmos_reference_model: Cosmos3-Super-Reasoner
+  cosmos_target_model: Cosmos3-Edge
+  disclaimer: Official Cosmos prompt-guide examples are applied to Edge; identical answers are not expected.
+sources:
+  cosmos:
+    repository: https://github.com/NVIDIA/cosmos
+    revision: e7ad5e77eecd47acadf17db47d6eb56282a099cc
+  rynnbrain:
+    repository: https://github.com/alibaba-damo-academy/RynnBrain
+    local_checkout: external/RynnBrain
+
+cosmos:
+  - experiment_id: C1
+    task: situation_understanding
+    media: cosmos/situation_understanding.mp4
+    prompt_key: situation_understanding
+    parse_mode: none
+    source_path: cookbooks/cosmos3/reasoner/assets/situation_understanding.mp4
+  - experiment_id: C2
+    task: temporal_localization
+    media: cosmos/temporal_localization.mp4
+    prompt_key: temporal_localization
+    parse_mode: temporal_segments
+    source_path: cookbooks/cosmos3/reasoner/assets/temporal_localization_1.mp4
+  - experiment_id: C3
+    task: physical_plausibility
+    media: cosmos/physical_plausibility.mp4
+    prompt_key: physical_plausibility
+    parse_mode: plausibility_choice
+    source_path: cookbooks/cosmos3/reasoner/assets/physical_plausibility.mp4
+
+rynnbrain:
+  - experiment_id: R1
+    task: object_grounding
+    media: rynnbrain/object_grounding.jpg
+    prompt_key: object_grounding
+    source_path: cookbooks/assets/object_location/images/000000086408.jpg
+  - experiment_id: R2
+    task: affordance_image
+    media: rynnbrain/affordance.png
+    prompt_key: affordance_image
+    source_path: cookbooks/assets/affordance_location/images/Snipaste_2025-03-06_11-04-32.jpg
+  - experiment_id: R5
+    task: affordance_video
+    media: rynnbrain/affordance_video_frames
+    prompt_key: affordance_video
+    source_path: cookbooks/assets/affordance_location/videos/0
+  - experiment_id: R4
+    task: trajectory_image
+    media: rynnbrain/trajectory.png
+    prompt_key: trajectory_image
+    source_path: cookbooks/assets/trajectory_location/images/Snipaste_2025-03-11_21-08-58.png
+  - experiment_id: R6
+    task: trajectory_video
+    media: rynnbrain/trajectory_video_frames
+    prompt_key: trajectory_video
+    source_path: cookbooks/assets/trajectory_location/videos/0
+  - experiment_id: R3
+    task: contact_point
+    media: rynnbrain/contact_point.png
+    prompt_key: contact_point
+    source_path: cookbooks/assets/contact_point_prediction/images/pen.png

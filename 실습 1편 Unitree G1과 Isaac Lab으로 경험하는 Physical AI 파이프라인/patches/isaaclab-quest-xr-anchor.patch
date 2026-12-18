@@ -1,0 +1,29 @@
+diff --git a/source/isaaclab_teleop/isaaclab_teleop/xr_anchor_manager.py b/source/isaaclab_teleop/isaaclab_teleop/xr_anchor_manager.py
+index a225b7f..240528d 100644
+--- a/source/isaaclab_teleop/isaaclab_teleop/xr_anchor_manager.py
++++ b/source/isaaclab_teleop/isaaclab_teleop/xr_anchor_manager.py
+@@ -85,6 +85,24 @@ class XrAnchorManager:
+                 position=self._xr_cfg.anchor_pos,
+                 orientation=np.array([w, x, y, z], dtype=np.float64),
+             )
++        except AttributeError as e:
++            if "_get_backend_utils" not in str(e):
++                raise
++            # Lab's PhysxManager no longer implements the legacy Core backend
++            # hook used by SingleXFormPrim. Author this visual-only anchor in
++            # USD, preserving the requested WORLD pose under its parent.
++            from isaaclab.sim.utils.stage import get_current_stage
++            from pxr import Gf, Usd, UsdGeom
++
++            stage = get_current_stage()
++            anchor = UsdGeom.Xform.Define(stage, self._xr_anchor_headset_path)
++            parent = anchor.GetPrim().GetParent()
++            parent_world = UsdGeom.XformCache(Usd.TimeCode.Default()).GetLocalToWorldTransform(parent)
++            world = Gf.Matrix4d(1.0)
++            world.SetRotateOnly(Gf.Quatd(float(w), Gf.Vec3d(float(x), float(y), float(z))))
++            world.SetTranslateOnly(Gf.Vec3d(*[float(v) for v in self._xr_cfg.anchor_pos]))
++            anchor.MakeMatrixXform().Set(world * parent_world.GetInverse())
++            logger.info("Created XR anchor with USD compatibility fallback")
+         except Exception as e:
+             logger.warning(f"Failed to create XR anchor prim: {e}")
+ 

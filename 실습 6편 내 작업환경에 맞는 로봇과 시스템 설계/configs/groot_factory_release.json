@@ -1,0 +1,9 @@
+{
+  "release": "P6_GR00T_factory_checkpoint1500",
+  "source": "2026-11-27/01_official_n16_pipeline_factory_adaptation/study_03/inference_checkpoints/checkpoint-1500",
+  "weights_sha256": {
+    "model-00001-of-00003.safetensors": "894f6f7fdd2973b10a963c60f237c2636ca6df53c42fe44d93862abaf09e96a0",
+    "model-00002-of-00003.safetensors": "6d5783ab7cf7dabba46999be699c6ee91b569fc6299e8d2e6ea2f2e2bcc484b6",
+    "model-00003-of-00003.safetensors": "d50ccd285740c11224abff16947a9ca6861e6c5efa7be6f82446c122aaa07572"
+  }
+}

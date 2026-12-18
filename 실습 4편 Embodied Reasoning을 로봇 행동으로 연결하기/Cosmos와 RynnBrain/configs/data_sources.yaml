@@ -1,0 +1,17 @@
+schema_version: 1
+official_sources:
+  cosmos_framework:
+    repo: https://github.com/NVIDIA/cosmos-framework.git
+    revision: 18d90eacbda778e666e6978dc1ab6ba8635400e3
+    destination: external/cosmos-framework
+  rynnbrain:
+    repo: https://github.com/alibaba-damo-academy/RynnBrain.git
+    revision: 5b8641993fd265300dba89f079d9b708ffe19ed4
+    destination: external/RynnBrain
+models:
+  cosmos:
+    repo_id: nvidia/Cosmos3-Edge
+    revision: a9d944e2c6a1bf9f48b92ad16348e70c5f1836ba
+  rynnbrain:
+    repo_id: Alibaba-DAMO-Academy/RynnBrain1.1-2B
+    revision: 36069aa841fc58f500d307316cbfdf379777ce8a

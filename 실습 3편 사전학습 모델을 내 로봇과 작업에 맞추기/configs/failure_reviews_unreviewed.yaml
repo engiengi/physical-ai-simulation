@@ -1,0 +1,3 @@
+# New runs start without the author's run-specific video annotations.
+# Pass this file explicitly with scripts/14_analyze_failures.py --reviews.
+reviews: []

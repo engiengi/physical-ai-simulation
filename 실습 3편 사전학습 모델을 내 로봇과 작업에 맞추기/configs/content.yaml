@@ -1,0 +1,17 @@
+checkpoint: lerobot/pi05_libero_finetuned_v044
+object_suite_episodes: 10
+layout_episodes: 20
+action_step_values: [5, 10, 20, 50]
+checkpoint_n_action_steps: 50
+layout_task_ids: [0, 1, 5]
+object_tasks:
+  - {id: 0, key: alphabet_soup, command: "pick up the alphabet soup and place it in the basket", command_ko: "알파벳 수프를 집어 바구니에 넣기"}
+  - {id: 1, key: bbq_sauce, command: "pick up the bbq sauce and place it in the basket", command_ko: "BBQ 소스를 집어 바구니에 넣기"}
+  - {id: 2, key: butter, command: "pick up the butter and place it in the basket", command_ko: "버터를 집어 바구니에 넣기"}
+  - {id: 3, key: chocolate_pudding, command: "pick up the chocolate pudding and place it in the basket", command_ko: "초콜릿 푸딩을 집어 바구니에 넣기"}
+  - {id: 4, key: cream_cheese, command: "pick up the cream cheese and place it in the basket", command_ko: "크림치즈를 집어 바구니에 넣기"}
+  - {id: 5, key: ketchup, command: "pick up the ketchup and place it in the basket", command_ko: "케첩을 집어 바구니에 넣기"}
+  - {id: 6, key: milk, command: "pick up the milk and place it in the basket", command_ko: "우유를 집어 바구니에 넣기"}
+  - {id: 7, key: orange_juice, command: "pick up the orange juice and place it in the basket", command_ko: "오렌지 주스를 집어 바구니에 넣기"}
+  - {id: 8, key: salad_dressing, command: "pick up the salad dressing and place it in the basket", command_ko: "샐러드 드레싱을 집어 바구니에 넣기"}
+  - {id: 9, key: tomato_sauce, command: "pick up the tomato sauce and place it in the basket", command_ko: "토마토소스를 집어 바구니에 넣기"}

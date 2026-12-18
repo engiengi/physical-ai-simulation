@@ -1,0 +1,21 @@
+# Explicit video decode: official default disables generated pixels.
+checkpoint_path: null
+device: cuda:0
+server:
+  host: 127.0.0.1
+  port: 8848
+inference:
+  denoise_steps: 10
+  denoise_mode: sync
+  inference_mode: sync
+optimization:
+  decode_video: true
+  dit_cache:
+    enabled: false
+    cosine_threshold: 0.99
+    max_skips: 3
+  compile:
+    enabled: false
+  prompt_embed_cache:
+    enabled: true
+    maxsize: 32

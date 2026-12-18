@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "task": "temporal_localization",
+  "source_sha256": "ded87432294009b3eb3a3f946ef1e50624491bccfc087ce7d2d507fad6376b6a",
+  "source_url": "https://raw.githubusercontent.com/NVIDIA/cosmos/e7ad5e77eecd47acadf17db47d6eb56282a099cc/cookbooks/cosmos3/reasoner/assets/temporal_localization_1.mp4",
+  "prompt_source": "https://github.com/NVIDIA/cosmos/blob/e7ad5e77eecd47acadf17db47d6eb56282a099cc/cookbooks/cosmos3/reasoner/reasoner_prompt_guide.md#temporal-localization",
+  "system_prompt": "You are a helpful assistant.",
+  "chat_template_kwargs": {"enable_thinking": false},
+  "prompt": "List all action segments in the video.\n\nProvide the result in json format with 'seconds' for time depiction for each event. Use keywords 'start', 'end' and 'caption' in the json output. Please list multiple events if applicable.\n\n```json\n[\n{\n  \"start\": t_start,\n  \"end\": t_end,\n  \"caption\": EVENT1\n},\n{\n  \"start\": t_start,\n  \"end\": t_end,\n  \"caption\": EVENT2\n},\n...\n]\n```",
+  "video_fps": 4.0,
+  "frame_count_multiple": 2,
+  "pixel_padding_multiple": 32,
+  "models": {
+    "edge": {
+      "model_id": "nvidia/Cosmos3-Edge",
+      "revision": "a9d944e2c6a1bf9f48b92ad16348e70c5f1836ba"
+    },
+    "super": {
+      "model_id": "nvidia/Cosmos3-Super",
+      "revision": "f543c56225b2e04d0ad141e29655be3a45d9c455"
+    }
+  },
+  "generation_profiles": {
+    "official_sampling": {
+      "seeds": [0, 1, 2],
+      "temperature": 0.7,
+      "top_p": 0.8,
+      "top_k": 20,
+      "repetition_penalty": 1.0,
+      "presence_penalty": 1.5,
+      "max_tokens": 4096
+    },
+    "greedy": {
+      "seeds": [0],
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": -1,
+      "repetition_penalty": 1.0,
+      "presence_penalty": 0.0,
+      "max_tokens": 4096
+    }
+  },
+  "engine": {
+    "dtype": "bfloat16",
+    "tensor_parallel_size": 1,
+    "max_model_len": 98304,
+    "max_num_seqs": 1,
+    "max_num_batched_tokens": 2048,
+    "skip_mm_profiling": true,
+    "gpu_memory_utilization": 0.9,
+    "enforce_eager": true,
+    "enable_prefix_caching": false,
+    "limit_mm_per_prompt": {"video": {"count": 1, "num_frames": 74, "width": 1280, "height": 736}, "image": 0},
+    "mm_processor_kwargs": {"do_sample_frames": false, "do_resize": false, "size": {"shortest_edge": 4096, "longest_edge": 100663296}}
+  },
+  "interpretation": {
+    "official_super_output_is_ground_truth": false,
+    "scope": "One fixed video; qualitative comparison, not a model benchmark.",
+    "native_processors": "Identical RGB frames and source timestamps; model-native temporal patching/tokenization can differ.",
+    "sampling": "Even frame count near 4 FPS, uniformly across the original duration. Source frame indices and timestamps are saved."
+  }
+}

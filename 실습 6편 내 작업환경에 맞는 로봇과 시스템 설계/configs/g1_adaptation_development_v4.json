@@ -1,0 +1,53 @@
+{
+  "purpose": "V4 model selection only. V3 test seeds have become development conditions; never describe this as fresh test.",
+  "trials": [
+    {
+      "seed": 9700,
+      "robot_xy_offset_m": [
+        -0.011,
+        -0.004
+      ],
+      "robot_yaw_offset_rad": 0.012
+    },
+    {
+      "seed": 9701,
+      "robot_xy_offset_m": [
+        0.009,
+        -0.011
+      ],
+      "robot_yaw_offset_rad": -0.012
+    },
+    {
+      "seed": 9702,
+      "robot_xy_offset_m": [
+        -0.004,
+        0.011
+      ],
+      "robot_yaw_offset_rad": 0.006
+    },
+    {
+      "seed": 9703,
+      "robot_xy_offset_m": [
+        0.011,
+        0.002
+      ],
+      "robot_yaw_offset_rad": -0.006
+    },
+    {
+      "seed": 9704,
+      "robot_xy_offset_m": [
+        0.002,
+        -0.003
+      ],
+      "robot_yaw_offset_rad": 0.003
+    },
+    {
+      "seed": 9705,
+      "robot_xy_offset_m": [
+        -0.009,
+        0.007
+      ],
+      "robot_yaw_offset_rad": -0.004
+    }
+  ]
+}

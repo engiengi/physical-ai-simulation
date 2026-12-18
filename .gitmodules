@@ -1,0 +1,6 @@
+[submodule "실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/lerobot"]
+	path = 실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/lerobot
+	url = https://github.com/huggingface/lerobot.git
+[submodule "실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/LIBERO-plus"]
+	path = 실습 3편 사전학습 모델을 내 로봇과 작업에 맞추기/external/LIBERO-plus
+	url = https://github.com/sylvestf/LIBERO-plus.git

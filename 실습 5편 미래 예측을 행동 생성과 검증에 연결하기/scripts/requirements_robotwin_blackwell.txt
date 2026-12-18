@@ -1,0 +1,37 @@
+# Install torch==2.7.1 torchvision==0.22.1 from the cu128 index FIRST.
+# This differs from the official torch2.4.1 reference to support RTX5070.
+numpy<2
+sapien==3.0.0b1
+mplib==0.2.1
+scipy==1.15.3
+transforms3d==0.4.2
+gymnasium==0.29.1
+trimesh==4.4.3
+open3d==0.18.0
+imageio==2.34.2
+imageio-ffmpeg
+pydantic
+h5py
+pyglet<2
+termcolor
+av
+matplotlib
+websockets
+pyyaml
+msgpack
+einops
+warp-lang==1.13.0
+ninja
+setuptools<80
+wheel
+hydra-core
+tqdm
+openai
+zarr<3
+toppra
+setuptools_scm
+pybind11
+yourdfpy
+numpy-quaternion
+importlib_resources
+scikit-image
