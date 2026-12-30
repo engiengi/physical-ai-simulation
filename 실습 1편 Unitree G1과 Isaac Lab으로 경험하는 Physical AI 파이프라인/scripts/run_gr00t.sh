@@ -32,6 +32,7 @@ Usage: run_gr00t.sh MODE [arguments]
 Checkpoint-first modes:
   download-checkpoint       Download NVIDIA checkpoint revision gn1_6.
   eval                      Integrated, 1-env / 1-episode closed-loop evaluation.
+                            Set EVAL_HEADLESS=0 to open the local Isaac Sim GUI.
   eval-trace SESSION        One episode + exact policy inputs/outputs/commands; new output only.
   eval-many [N] [EPISODES]  Integrated evaluation (defaults: 5 envs, 5 episodes).
   eval-stats [N] [EPISODES] Aggregate evaluation without video (defaults: 5 envs, 50 episodes).
@@ -274,7 +275,7 @@ train_command() {
 case "${MODE}" in
     download-checkpoint)
         require_container "${GROOT_CONTAINER}"
-        docker exec "${DOCKER_EXEC_FLAGS[@]}" "${GROOT_CONTAINER}" python -c '
+        docker exec "${DOCKER_EXEC_FLAGS[@]}" "${GROOT_CONTAINER}" /isaac-sim/python.sh -c '
 import sys
 from huggingface_hub import snapshot_download
 snapshot_download("nvidia/GN1x-Tuned-Arena-G1-Loco-Manipulation", revision="gn1_6",
