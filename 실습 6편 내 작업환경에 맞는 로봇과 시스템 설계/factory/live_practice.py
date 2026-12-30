@@ -1,10 +1,25 @@
 """Learner controls for a running Kit application (import after app creation)."""
 import os
 
+
+def require_stream_host(parser=None):
+    host = os.environ.get("ISAACSIM_HOST", "")
+    if not host.strip() or host != host.strip():
+        message = (
+            "렌더링 터미널에서 ISAACSIM_HOST를 설정하세요. "
+            "같은 PC에서 볼 때는 export ISAACSIM_HOST=127.0.0.1, "
+            'Brev에서는 export ISAACSIM_HOST="$(curl -4fsS https://api.ipify.org)" '
+            "실행 후 주소를 확인하세요."
+        )
+        if parser is not None:
+            parser.error(message)
+        raise ValueError(message)
+    return host
+
+
 def stream_arguments(enabled):
     if not enabled: return []
-    host=os.environ.get("ISAACSIM_HOST")
-    if not host: raise ValueError("Set ISAACSIM_HOST to the server public IP before --livestream")
+    host = require_stream_host()
     return [f"--/exts/omni.kit.livestream.app/primaryStream/publicIp={host}",
             "--/exts/omni.kit.livestream.app/primaryStream/signalPort=49100",
             "--/exts/omni.kit.livestream.app/primaryStream/streamPort=47998",

@@ -314,6 +314,9 @@ def main():
     p.add_argument('--action-steps',type=int,choices=range(1,51),default=10)
     p.add_argument('--pi05-only',action='store_true',help='Prepare the arm protocol; G1 uses g1_course.py')
     a=p.parse_args();study=a.study.resolve();study.relative_to(ROOT/'outputs')
+    if a.command == 'preview' and a.model == 'pi05':
+        from factory.live_practice import require_stream_host
+        require_stream_host(p)
     if a.command=='prepare':return prepare(study,a.pi05_only,a.protocol)
     study=latest_output(study)
     check(study)

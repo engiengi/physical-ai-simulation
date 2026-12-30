@@ -362,6 +362,9 @@ def main():
     p.add_argument('--max-minutes',type=float)
     p.add_argument('--accept-preview',action='store_true');p.add_argument('--accept-quality',action='store_true')
     a=p.parse_args();study=a.study.resolve();study.relative_to((ROOT/'outputs/student').resolve())
+    if a.livestream and a.command in ('preview', 'collect'):
+        from factory.live_practice import require_stream_host
+        require_stream_host(p)
     if a.max_minutes is not None and (not __import__('math').isfinite(a.max_minutes) or a.max_minutes<=0):p.error('max-minutes must be positive')
     if a.command=='prepare':prepare(study,a.source);return
     study=latest_output(study)

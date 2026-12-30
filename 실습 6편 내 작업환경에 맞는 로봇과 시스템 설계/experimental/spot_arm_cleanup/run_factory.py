@@ -25,6 +25,9 @@ p.add_argument('--spot-asset');p.add_argument('--spot-policy');p.add_argument('-
 p.add_argument('--interactive',action='store_true',help='Keep physics running and accept student text commands')
 p.add_argument('--livestream',action='store_true');p.add_argument('--record-video',action='store_true')
 a=p.parse_args()
+if a.livestream:
+    from factory.live_practice import require_stream_host
+    require_stream_host(p)
 if a.workshop:a.interactive=True;a.reasoner='scripted';a.items=2;a.layout='straight';a.background='legacy';a.placement='fixed'
 if a.interactive and a.reasoner!='er2' and not a.workshop:raise ValueError('Interactive commands require er2')
 if not a.id.replace('_','').isalnum():raise ValueError('Invalid run id')

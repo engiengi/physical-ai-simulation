@@ -39,6 +39,9 @@ def main():
     p.add_argument("--livestream", action="store_true")
     p.add_argument("--record-video", action="store_true")
     a = p.parse_args()
+    if a.execute and a.livestream:
+        from wam.common.live_practice import require_stream_host
+        require_stream_host(p)
     if a.episodes < 1 or len(set(a.scenes)) != len(a.scenes):
         p.error("Positive episodes and distinct scenes required")
     if (a.max_steps is not None and a.max_steps < 1) or a.request_timeout <= 0:

@@ -17,6 +17,9 @@ p.add_argument('--livestream',action='store_true');p.add_argument('--record-vide
 p.add_argument('--settings',type=Path)
 a=p.parse_args();root=Path(__file__).resolve().parents[1]
 if a.experiment=='go2' and (a.livestream or a.record_video):p.error('Live practice is available for qr; use the Go2 lesson for patrol')
+if a.livestream:
+    from factory.live_practice import require_stream_host
+    require_stream_host(p)
 out=Path(a.output)
 if out.is_absolute():out=out.relative_to(root)
 out=new_output(root/out,create=False).relative_to(root)

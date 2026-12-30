@@ -42,6 +42,9 @@ def main():
     p.add_argument("--livestream", action="store_true")
     p.add_argument("--record-video", action="store_true")
     a = p.parse_args()
+    if a.livestream:
+        from wam.common.live_practice import require_stream_host
+        require_stream_host(p)
     a.output = a.output.resolve()
     a.output = new_output(a.output)
     # Load the pinned Warp wheel before Kit can select its bundled Warp 1.7.1.
